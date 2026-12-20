@@ -147,7 +147,7 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
 
         <section className="sp-tier sp-tier-pro">
           <span className="sp-tier-tag">{t.tierProTag}</span>
-          <div className="sp-tier-price sp-mono">$19</div>
+          <div className="sp-tier-price sp-mono">$12</div>
           <span className="sp-muted">{t.tierProSub}</span>
           <ul>
             <li>{t.tierProF1}</li>
@@ -166,7 +166,7 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
 
         <section className="sp-tier">
           <span className="sp-tier-tag">{t.tierVendorTag}</span>
-          <div className="sp-tier-price sp-mono">$34</div>
+          <div className="sp-tier-price sp-mono">$29</div>
           <span className="sp-muted">{t.tierVendorSub}</span>
           <ul>
             <li>{t.tierVendorF1}</li>
@@ -329,7 +329,7 @@ export function PolicyPage({ locale, kind }: { locale: SiteLocale; kind: "privac
       ? "SignPetrel stores minimal anonymous page metrics on production only and relies on WindSeed Google sign-in for purchased workbooks and vendor submissions. We do not sell email addresses or contract data."
       : kind === "terms"
       ? "All pricing entries and annual cost estimates are for internal software budgeting only. SignPetrel does not provide legal advice or ESIGN/UETA/eIDAS compliance certification. Written vendor quotes always govern."
-      : "One-time purchases of the Excel workbook ($19) or vendor priority review ($34) can be refunded within 14 days if the file is defective or review has not started. Contact support through your account email.";
+      : "One-time purchases of the Excel workbook ($12) or vendor priority review ($29) can be refunded within 14 days if the file is defective or review has not started. Contact support through your account email.";
   return (
     <main className="sp-wrap" style={{ maxWidth: 760 }}>
       <Link to="/" className="sp-back">← {t.back}</Link>
