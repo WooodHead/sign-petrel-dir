@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Dynamische Absender-, Umschlag- & API-Formeln",
   tierProTag: "Vollversion ($12)",
   tierProSub: "Einmalzahlung",
-  tierProBtn: "Mappe kaufen · Google",
+  tierProBtn: "Mappe kaufen",
   tierProDownloadBtn: "Vollständige Arbeitsmappe laden (.xlsx)",
   tierProF1: "Alle geprüften Tools und veröffentlichten Preismodelle",
   tierProF2: "Dynamische Formeln für Limits, Zusatzlizenzen & API",

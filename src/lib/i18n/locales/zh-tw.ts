@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "內建席次、信封與 API 動態公式",
   tierProTag: "完整活頁簿 ($12)",
   tierProSub: "單次購買",
-  tierProBtn: "購買活頁簿 · Google",
+  tierProBtn: "購買活頁簿",
   tierProDownloadBtn: "下載完整活頁簿 (.xlsx)",
   tierProF1: "涵蓋所有已核實工具與公開定價模型",
   tierProF2: "內建信封上限、額外席次與 API 計算公式",

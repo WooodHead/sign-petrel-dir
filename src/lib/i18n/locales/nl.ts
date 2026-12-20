@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Directe formules voor verzenders, enveloppen en API",
   tierProTag: "Volledige werkmap ($12)",
   tierProSub: "Eenmalige aankoop",
-  tierProBtn: "Werkmap kopen · Google",
+  tierProBtn: "Werkmap kopen",
   tierProDownloadBtn: "Volledige werkmap downloaden (.xlsx)",
   tierProF1: "Alle geverifieerde tools en gepubliceerde prijsmodellen",
   tierProF2: "Formules voor limieten, extra licenties en API",

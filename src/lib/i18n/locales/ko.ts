@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "발송자, 봉투, API 실시간 수식 포함",
   tierProTag: "전체 워크북 ($12)",
   tierProSub: "일회성 구매",
-  tierProBtn: "워크북 구매 · Google",
+  tierProBtn: "워크북 구매",
   tierProDownloadBtn: "전체 워크북 다운로드 (.xlsx)",
   tierProF1: "검증된 모든 도구와 공개 요금 모델 수록",
   tierProF2: "봉투 한도, 추가 좌석, API 자동 계산 수식",

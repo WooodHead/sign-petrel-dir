@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "送信者数・封筒数・API の連動数式",
   tierProTag: "完全版ワークブック ($12)",
   tierProSub: "買い切り",
-  tierProBtn: "購入する · Google",
+  tierProBtn: "購入する",
   tierProDownloadBtn: "完全版ワークブックをダウンロード (.xlsx)",
   tierProF1: "確認済みの全ツールと公開料金モデルを収録",
   tierProF2: "封筒上限・追加シート・API の自動計算式",

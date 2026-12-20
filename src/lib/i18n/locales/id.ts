@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Rumus aktif pengirim, amplop & API",
   tierProTag: "Buku kerja lengkap ($12)",
   tierProSub: "Pembelian satu kali",
-  tierProBtn: "Beli buku kerja · Google",
+  tierProBtn: "Beli buku kerja",
   tierProDownloadBtn: "Unduh buku kerja lengkap (.xlsx)",
   tierProF1: "Semua alat terverifikasi dan model harga terbit",
   tierProF2: "Rumus batas amplop, kursi tambahan & API",

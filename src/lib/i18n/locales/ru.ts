@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Живые формулы для мест, конвертов и API",
   tierProTag: "Полная таблица ($12)",
   tierProSub: "Разовая покупка",
-  tierProBtn: "Купить таблицу · Google",
+  tierProBtn: "Купить таблицу",
   tierProDownloadBtn: "Скачать полную таблицу (.xlsx)",
   tierProF1: "Все проверенные сервисы и опубликованные тарифы",
   tierProF2: "Формулы лимитов конвертов, доп. мест и API",

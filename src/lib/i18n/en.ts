@@ -86,7 +86,7 @@ export const enLabels = {
   tierFreeF3: "Live sender, envelope & API formulas",
   tierProTag: "Full workbook ($12)",
   tierProSub: "One-time purchase",
-  tierProBtn: "Buy workbook · Google",
+  tierProBtn: "Buy workbook",
   tierProDownloadBtn: "Download full workbook (.xlsx)",
   tierProF1: "All verified tools and published pricing models",
   tierProF2: "Live envelope-cap, extra-seat & API formulas",

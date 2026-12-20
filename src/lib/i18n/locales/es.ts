@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Fórmulas activas de emisores, sobres y API",
   tierProTag: "Libro completo ($12)",
   tierProSub: "Pago único",
-  tierProBtn: "Comprar libro · Google",
+  tierProBtn: "Comprar libro",
   tierProDownloadBtn: "Descargar libro completo (.xlsx)",
   tierProF1: "Todas las herramientas verificadas y precios publicados",
   tierProF2: "Fórmulas activas para límites, licencias extra y API",

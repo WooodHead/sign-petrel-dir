@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Formules dynamiques expéditeurs, enveloppes et API",
   tierProTag: "Classeur complet ($12)",
   tierProSub: "Achat unique",
-  tierProBtn: "Acheter le classeur · Google",
+  tierProBtn: "Acheter le classeur",
   tierProDownloadBtn: "Télécharger le classeur complet (.xlsx)",
   tierProF1: "Tous les outils vérifiés et tarifs publics inclus",
   tierProF2: "Formules dynamiques de quotas, licences extra et API",

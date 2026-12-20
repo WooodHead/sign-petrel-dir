@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Żywe formuły dla nadawców, kopert i API",
   tierProTag: "Pełny skoroszyt ($12)",
   tierProSub: "Jednorazowy zakup",
-  tierProBtn: "Kup skoroszyt · Google",
+  tierProBtn: "Kup skoroszyt",
   tierProDownloadBtn: "Pobierz pełny skoroszyt (.xlsx)",
   tierProF1: "Wszystkie zweryfikowane narzędzia i oficjalne modele cenowe",
   tierProF2: "Formuły limitów kopert, dodatkowych stanowisk i API",

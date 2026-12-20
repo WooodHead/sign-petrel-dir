@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Formule dinamiche per mittenti, buste e API",
   tierProTag: "Cartella completa ($12)",
   tierProSub: "Acquisto singolo",
-  tierProBtn: "Acquista cartella · Google",
+  tierProBtn: "Acquista cartella",
   tierProDownloadBtn: "Scarica cartella completa (.xlsx)",
   tierProF1: "Tutti gli strumenti verificati e i listini pubblicati",
   tierProF2: "Formule attive per limiti buste, licenze extra e API",

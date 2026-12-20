@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Công thức động cho ghế, phong bì và API",
   tierProTag: "Bản đầy đủ ($12)",
   tierProSub: "Mua một lần",
-  tierProBtn: "Mua tệp tính · Google",
+  tierProBtn: "Mua tệp tính",
   tierProDownloadBtn: "Tải tệp đầy đủ (.xlsx)",
   tierProF1: "Toàn bộ công cụ đã xác minh và mô hình giá công bố",
   tierProF2: "Công thức tính hạn mức phong bì, ghế thêm và API",

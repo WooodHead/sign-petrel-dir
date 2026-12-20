@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Canlı gönderici, zarf ve API formülleri",
   tierProTag: "Tam çalışma kitabı ($12)",
   tierProSub: "Tek seferlik ödeme",
-  tierProBtn: "Kitabı satın al · Google",
+  tierProBtn: "Kitabı satın al",
   tierProDownloadBtn: "Tam çalışma kitabını indir (.xlsx)",
   tierProF1: "Tüm doğrulanmış araçlar ve yayınlanan fiyat modelleri",
   tierProF2: "Zarf limiti, ek koltuk ve API formülleri",

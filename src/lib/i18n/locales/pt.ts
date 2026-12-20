@@ -88,7 +88,7 @@ export default {
   tierFreeF3: "Fórmulas dinâmicas de remetentes, envelopes e API",
   tierProTag: "Planilha completa ($12)",
   tierProSub: "Compra única",
-  tierProBtn: "Comprar planilha · Google",
+  tierProBtn: "Comprar planilha",
   tierProDownloadBtn: "Baixar planilha completa (.xlsx)",
   tierProF1: "Todas as ferramentas verificadas e planos publicados",
   tierProF2: "Fórmulas de limite de envelopes, assentos extras e API",
