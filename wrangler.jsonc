@@ -1,0 +1,91 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sign-petrel-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-01-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "vars": {
+    "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+    "SITE_STAGE": "local",
+    "INDEXNOW_KEY": "e3d59c9295d860dfd397220a82a92cf2"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sign-petrel-dir-db-dev",
+      "database_id": "5f741b15-a900-41cd-b711-7e40a47acb58"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app-dev"
+    }
+  ],
+  "env": {
+    "dev": {
+      "name": "sign-petrel-dir-dev",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "SITE_STAGE": "dev",
+        "INDEXNOW_KEY": "e3d59c9295d860dfd397220a82a92cf2"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "sign-petrel-dir-db-dev",
+          "database_id": "5f741b15-a900-41cd-b711-7e40a47acb58"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "signpetrel-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ]
+    },
+    "prod": {
+      "name": "sign-petrel-dir",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "SITE_STAGE": "prod",
+        "INDEXNOW_KEY": "e3d59c9295d860dfd397220a82a92cf2"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "sign-petrel-dir-db",
+          "database_id": "cd058a89-1644-4887-a276-9f86bc52f06f"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "signpetrel.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": ["42 5 * * *"]
+      }
+    }
+  }
+}

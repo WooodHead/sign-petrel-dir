@@ -1,0 +1,824 @@
+{
+  "boldsign": {
+    "logo": "/media/items/logos/boldsign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/boldsign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dropbox-sign": {
+    "logo": "/media/items/logos/dropbox-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dropbox-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signwell": {
+    "logo": "/media/items/logos/signwell.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/signwell.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-sign": {
+    "logo": "/media/items/logos/zoho-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoho-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signnow": {
+    "logo": "/media/items/logos/signnow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signnow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docusign": {
+    "logo": "/media/items/logos/docusign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docusign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signaturely": {
+    "logo": "/media/items/logos/signaturely.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signaturely.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signrequest": {
+    "logo": "/media/items/logos/signrequest.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signrequest.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signeasy": {
+    "logo": "/media/items/logos/signeasy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signeasy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nitro-sign": {
+    "logo": "/media/items/logos/nitro-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nitro-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "foxit-esign": {
+    "logo": "/media/items/logos/foxit-esign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/foxit-esign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docuseal": {
+    "logo": "/media/items/logos/docuseal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docuseal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opensign": {
+    "logo": "/media/items/logos/opensign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/opensign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "documenso": {
+    "logo": "/media/items/logos/documenso.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/documenso.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xodo-sign": {
+    "logo": "/media/items/logos/xodo-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/xodo-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "libresign": {
+    "logo": "/media/items/logos/libresign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/libresign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "firma": {
+    "logo": "/media/items/logos/firma.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/firma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "esignatures": {
+    "logo": "/media/items/logos/esignatures.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/esignatures.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "getaccept": {
+    "logo": "/media/items/logos/getaccept.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/getaccept.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "skribble": {
+    "logo": "/media/items/logos/skribble.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/skribble.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yousign": {
+    "logo": "/media/items/logos/yousign.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/yousign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "proposify": {
+    "logo": "/media/items/logos/proposify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/proposify.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "qwilr": {
+    "logo": "/media/items/logos/qwilr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qwilr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "better-proposals": {
+    "logo": "/media/items/logos/better-proposals.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/better-proposals.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "contractbook": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "dottedsign": {
+    "logo": "/media/items/logos/dottedsign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dottedsign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "concord": {
+    "logo": "/media/items/logos/concord.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/concord.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signable": {
+    "logo": "/media/items/logos/signable.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/signable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "spotdraft": {
+    "logo": "/media/items/logos/spotdraft.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/spotdraft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "linksquares": {
+    "logo": "/media/items/logos/linksquares.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/linksquares.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ironclad": {
+    "logo": "/media/items/logos/ironclad.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ironclad.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "agiloft": {
+    "logo": "/media/items/logos/agiloft.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/agiloft.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jotform-sign": {
+    "logo": "/media/items/logos/jotform-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jotform-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onespan-sign": {
+    "logo": "/media/items/logos/onespan-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onespan-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sertifi": {
+    "logo": "/media/items/logos/sertifi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sertifi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signix": {
+    "logo": "/media/items/logos/signix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "globalsign": {
+    "logo": "/media/items/logos/globalsign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/globalsign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "icertis": {
+    "logo": "/media/items/logos/icertis.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/icertis.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "digicert-sign": {
+    "logo": "/media/items/logos/digicert-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/digicert-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "namirial": {
+    "logo": "/media/items/logos/namirial.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/namirial.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dtrust-sign": {
+    "logo": "/media/items/logos/dtrust-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dtrust-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signicat": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "scrive": {
+    "logo": "/media/items/logos/scrive.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/scrive.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "penneo": {
+    "logo": "/media/items/logos/penneo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/penneo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "visma-addo": {
+    "logo": "/media/items/logos/visma-addo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/visma-addo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "swisscom-sign": {
+    "logo": "/media/items/logos/swisscom-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/swisscom-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autenti": {
+    "logo": "/media/items/logos/autenti.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autenti.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "viafirma": {
+    "logo": "/media/items/logos/viafirma.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/viafirma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fides": {
+    "logo": "/media/items/logos/fides.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fides.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dokobit": {
+    "logo": "/media/items/logos/dokobit.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dokobit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signwell-api": {
+    "logo": "/media/items/logos/signwell-api.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/signwell-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "getsign": {
+    "logo": "/media/items/logos/getsign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/getsign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dropbox-sign-api": {
+    "logo": "/media/items/logos/dropbox-sign-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dropbox-sign-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "boldsign-api": {
+    "logo": "/media/items/logos/boldsign-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/boldsign-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signnow-api": {
+    "logo": "/media/items/logos/signnow-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signnow-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfco-sign": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "documenso-api": {
+    "logo": "/media/items/logos/documenso-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/documenso-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docusign-api": {
+    "logo": "/media/items/logos/docusign-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docusign-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docuseal-api": {
+    "logo": "/media/items/logos/docuseal-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docuseal-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zoho-sign-api": {
+    "logo": "/media/items/logos/zoho-sign-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoho-sign-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandadoc-api": {
+    "logo": "/media/items/logos/pandadoc-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pandadoc-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rpost-rsign": {
+    "logo": "/media/items/logos/rpost-rsign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rpost-rsign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yudopaper": {
+    "logo": "/media/items/logos/yudopaper.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/yudopaper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yousign-api": {
+    "logo": "/media/items/logos/yousign-api.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/yousign-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "legalesign": {
+    "logo": "/media/items/logos/legalesign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/legalesign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "annature": {
+    "logo": "/media/items/logos/annature.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/annature.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "secured-signing": {
+    "logo": "/media/items/logos/secured-signing.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/secured-signing.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leegality": {
+    "logo": "/media/items/logos/leegality.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leegality.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fusesign": {
+    "logo": "/media/items/logos/fusesign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fusesign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signdesk": {
+    "logo": "/media/items/logos/signdesk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signdesk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "d4sign": {
+    "logo": "/media/items/logos/d4sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/d4sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "digio": {
+    "logo": "/media/items/logos/digio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/digio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autentique": {
+    "logo": "/media/items/logos/autentique.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autentique.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fad-sign": {
+    "logo": "/media/items/logos/fad-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fad-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "emudhra": {
+    "logo": "/media/items/logos/emudhra.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/emudhra.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zapsign": {
+    "logo": "/media/items/logos/zapsign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zapsign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "modusign": {
+    "logo": "/media/items/logos/modusign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/modusign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cloudsign": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/cloudsign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "proposaland": {
+    "logo": "/media/items/logos/proposaland.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/proposaland.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gmosign": {
+    "logo": "/media/items/logos/gmosign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gmosign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docu-sign-clm": {
+    "logo": "/media/items/logos/docu-sign-clm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docu-sign-clm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bonsai-sign": {
+    "logo": "/media/items/logos/bonsai-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bonsai-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "glosign": {
+    "logo": "/media/items/logos/glosign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/glosign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dubsado": {
+    "logo": "/media/items/logos/dubsado.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dubsado.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nusii": {
+    "logo": "/media/items/logos/nusii.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nusii.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "plutio": {
+    "logo": "/media/items/logos/plutio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plutio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "contractsafe": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "bidsketch": {
+    "logo": "/media/items/logos/bidsketch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bidsketch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "honeybook": {
+    "logo": "/media/items/logos/honeybook.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/honeybook.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "proposable": {
+    "logo": "/media/items/logos/proposable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/proposable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "revv": {
+    "logo": "/media/items/logos/revv.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/revv.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "contractworks": {
+    "logo": "/media/items/logos/contractworks.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/contractworks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cobblestone": {
+    "logo": "/media/items/logos/cobblestone.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cobblestone.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "summize": {
+    "logo": "/media/items/logos/summize.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/summize.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rfpio-sign": {
+    "logo": "/media/items/logos/rfpio-sign.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rfpio-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wherewolf": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "waiverforever": {
+    "logo": "/media/items/logos/waiverforever.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waiverforever.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "malbek": {
+    "logo": "/media/items/logos/malbek.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/malbek.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartwaiver": {
+    "logo": "/media/items/logos/smartwaiver.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/smartwaiver.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandadoc-cpq": {
+    "logo": "/media/items/logos/pandadoc-cpq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pandadoc-cpq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waiverelectronic": {
+    "logo": "/media/items/logos/waiverelectronic.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/waiverelectronic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandadoc-forms": {
+    "logo": "/media/items/logos/pandadoc-forms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pandadoc-forms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waiversign": {
+    "logo": "/media/items/logos/waiversign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waiversign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fillout-sign": {
+    "logo": "/media/items/logos/fillout-sign.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fillout-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cognitoforms": {
+    "logo": "/media/items/logos/cognitoforms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cognitoforms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tally-sign": {
+    "logo": "/media/items/logos/tally-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tally-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smallpdf-sign": {
+    "logo": "/media/items/logos/smallpdf-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smallpdf-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "formstack-sign": {
+    "logo": "/media/items/logos/formstack-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/formstack-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ilovepdf-sign": {
+    "logo": "/media/items/logos/ilovepdf-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ilovepdf-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfiller": {
+    "logo": "/media/items/logos/pdfiller.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfiller.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sejda-sign": {
+    "logo": "/media/items/logos/sejda-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sejda-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sodapdf": {
+    "logo": "/media/items/logos/sodapdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sodapdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdfelement-sign": {
+    "logo": "/media/items/logos/pdfelement-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pdfelement-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sign-pdf-net": {
+    "logo": "/media/items/logos/sign-pdf-net.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sign-pdf-net.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dochub": {
+    "logo": "/media/items/logos/dochub.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dochub.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pdf-architect": {
+    "logo": "/media/items/logos/pdf-architect.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pdf-architect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "blueink": {
+    "logo": "/media/items/logos/blueink.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/blueink.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rightsignature": {
+    "logo": "/media/items/logos/rightsignature.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rightsignature.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lumin-pdf": {
+    "logo": "/media/items/logos/lumin-pdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lumin-pdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "esignlive": {
+    "logo": "/media/items/logos/esignlive.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/esignlive.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signaturit-group": {
+    "logo": "/media/items/logos/signaturit-group.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signaturit-group.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "edicom": {
+    "logo": "/media/items/logos/edicom.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/edicom.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "notarize": {
+    "logo": "/media/items/logos/notarize.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/notarize.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stavvy": {
+    "logo": "/media/items/logos/stavvy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stavvy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onenotary": {
+    "logo": "/media/items/logos/onenotary.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/onenotary.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "blue-notary": {
+    "logo": "/media/items/logos/blue-notary.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/blue-notary.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "commonpaper": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "docusign-rooms": {
+    "logo": "/media/items/logos/docusign-rooms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docusign-rooms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "formswift": {
+    "logo": "/media/items/logos/formswift.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/formswift.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stirling-pdf": {
+    "logo": "/media/items/logos/stirling-pdf.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stirling-pdf.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pandadoc-waiver": {
+    "logo": "/media/items/logos/pandadoc-waiver.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pandadoc-waiver.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "odoo-sign": {
+    "logo": "/media/items/logos/odoo-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/odoo-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nextcloud-sign": {
+    "logo": "/media/items/logos/nextcloud-sign.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nextcloud-sign.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "signaturely-api": {
+    "logo": "/media/items/logos/signaturely-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/signaturely-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docuseal-pro": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/docuseal-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docu-sign-gen": {
+    "logo": "/media/items/logos/docu-sign-gen.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/docu-sign-gen.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docusign-identify": {
+    "logo": "/media/items/logos/docusign-identify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docusign-identify.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

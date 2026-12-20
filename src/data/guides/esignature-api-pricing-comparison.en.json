@@ -1,0 +1,237 @@
+{
+  "slug": "esignature-api-pricing-comparison",
+  "title": "Embedded E-Signature API Pricing: Tier Jumps vs Metered Docs",
+  "summary": "Exact math comparing Docusign API ($50/$300/$480), Dropbox Sign API ($75/$250), SignWell, DocuSeal, and Documenso.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 9,
+  "intro": [
+    "Buying an e-signature API for embedded SaaS workflows is completely different from buying seats for an internal sales or legal team. In a web portal, your application sends agreements on behalf of customers, partners, or candidates who never hold a vendor seat. Public pricing pages split sharply into two economic models: fixed monthly subscription tiers with hard envelope ceilings, and metered or prepaid credit schedules that scale roughly linearly with volume.",
+    "The pricing trap rarely appears at day one. Most engineering teams prototype comfortably inside a starter plan or free monthly allowance. Six months later, crossing envelope number 41 or request number 51 forces a multi-thousand-dollar annual jump to the next fixed tier. This guide lays out the exact 2026-12-20 live-verified public rates, step-jump economics, break-even points, and procurement checks across 15 vendor pricing pages.",
+    "Disclaimer: USD estimates in this guide are for internal software budgeting only and rely on public vendor pricing pages checked on 2026-12-20. They exclude sales taxes, VAT/GST, SMS identity verification, notarization, custom integrations, self-hosting infrastructure, engineering maintenance labor, and custom negotiated add-ons. Written vendor quotes and executed order forms govern actual pricing. Nothing in this guide constitutes legal advice or ESIGN, UETA, or eIDAS compliance certification; consult qualified legal counsel before formal deployment."
+  ],
+  "sections": [
+    {
+      "heading": "Why API Pricing Breaks Differently Than Seat Pricing",
+      "paragraphs": [
+        "Traditional web e-signature plans charge per internal sender and pair each seat with a periodic envelope quota. For example, Docusign Web Standard lists $30/user/mo with 100 envelopes per user per year, Blueink Standard lists $15/user/mo with 120 envelopes per user per year, and Zoho Sign Standard lists $10/user/mo with 25 envelopes per user per month. Those plans assume predictable staff headcount sending documents manually.",
+        "Embedded API integrations reverse that ratio. One backend service account might generate 120, 500, or 2,000 signature requests every month while zero internal staff open the vendor web interface. When software teams evaluate API pricing using seat-based assumptions, they underestimate how quickly envelope limits become the primary budget driver.",
+        "Counting definitions also vary across vendors and materially change realized unit cost. A single transaction might be labeled an envelope, a signature request, a document, or a packet. Before modeling annual spend, confirm in writing whether drafts, cancelled sends, expired requests, reminder emails, voided replacements, and multi-document packets consume one quota unit or multiple units."
+      ],
+      "bullets": [
+        "Separate internal operator seats from automated API send volume when building your annual budget sheet.",
+        "Ask every vendor in writing whether voided, corrected, or expired envelopes refund quota or count permanently against your allowance.",
+        "Confirm whether multi-recipient signing order (two or more signers on one PDF) counts as one unit or multiple units.",
+        "Verify whether sandbox testing is fully free and separated from production envelope billing before launching integration tests."
+      ]
+    },
+    {
+      "heading": "Fixed Subscription Tier Cliffs vs Metered and Prepaid Models",
+      "paragraphs": [
+        "Legacy enterprise API leaders price primarily through fixed monthly subscription brackets. Docusign API lists Starter at $50/mo ($600/yr) for 40 envelopes/mo, Intermediate at $300/mo ($3,600/yr) for 100 envelopes/mo, and Advanced at $480/mo ($5,760/yr) where exact envelope caps and overage pricing require verification or a direct vendor quote. Dropbox Sign API follows a similar pattern with Essentials at $75/mo ($900/yr) for 50 signature requests/mo and Standard at $250/mo ($3,000/yr) for 100 requests/mo, with higher tiers requiring a quote.",
+        "Developer-focused metered and prepaid providers remove those sudden monthly cliffs. DocuSeal charges a flat $0.20 per document on its metered API while also offering Cloud Pro at $20/user/mo ($200/yr billed annually) and a $0-license self-hosted open-source edition. SignWell API gives the first 25 API documents per month free with a card on file, then starts at $0.85 per document and slides down to $0.20 per document at high volume (exact intermediate volume bracket cutoffs must be checked on SignWell's live pricing calculator or confirmed by quote).",
+        "Prepaid credit bundles offer a third path for lumpy or seasonal businesses. eSignatures.com includes API access and unlimited users with credits that never expire, stepping down cleanly from $0.49 per document ($50 to $100 packs) to $0.47 ($500), $0.45 ($1,000), $0.43 ($2,000), $0.41 ($5,000), $0.33 ($10,000), $0.28 ($20,000), $0.25 ($50,000), and $0.20 ($100,000). Modular automation platforms such as Anvil Etch publish transparent per-event pricing: $0 free UI for 2 users, $1.50 per Etch e-sign packet, $0.10 per PDF fill, and $1.00 per workflow submission."
+      ],
+      "bullets": [
+        "Fixed-tier APIs provide predictable monthly invoices inside a narrow volume band, but penalize teams crossing the ceiling by even one envelope.",
+        "Metered APIs align invoice spend directly with actual customer onboarding or contract volume, which protects margins during slow quarters.",
+        "Non-expiring prepaid credits eliminate unused monthly quota waste for real estate, seasonal staffing, grant cycles, or project-based workflows.",
+        "Always check whether published monthly rates require an annual commitment paid upfront or permit true month-to-month cancellation."
+      ]
+    },
+    {
+      "heading": "Reading the Exact Step-Jump Math Before You Outgrow Starter",
+      "paragraphs": [
+        "The single most common budgeting error is dividing a plan's monthly price by its maximum cap and assuming you will pay that rate in practice. On Docusign API Starter ($50/mo, 40 envelopes/mo), hitting exactly 40 envelopes yields $1.25 per envelope. At 25 envelopes/mo, the effective cost rises to $2.00 per envelope. The real shock hits at envelope 41: upgrading to Intermediate ($300/mo, 100 envelopes/mo) adds $250/mo ($3,000/yr) — a 6x price increase — for just 60 additional envelopes per month.",
+        "Spread across those 60 newly unlocked envelopes, the incremental cost of moving from Docusign Starter to Intermediate equals $4.17 per extra envelope. A growing product sending 41 envelopes/mo pays an effective rate of $7.32 per envelope on Intermediate until traffic catches up. Even at 50 envelopes/mo, effective spend is $6.00 per envelope. Only when traffic reaches the full 100 envelopes/mo ceiling does Intermediate settle down to $3.00 per envelope, and sending 101 envelopes forces a quote conversation or a jump to Advanced at $480/mo ($5,760/yr; exact cap and overages quote-required).",
+        "Dropbox Sign API displays a similar staircase, though slightly less steep. Moving from Essentials ($75/mo, 50 requests/mo, $1.50/req at cap) to Standard ($250/mo, 100 requests/mo, $2.50/req at cap) adds $175/mo ($2,100/yr) — a 3.33x jump — for 50 additional requests/mo. That equates to $3.50 per incremental request slot, or $4.90 per request if you send 51 requests/mo. Note also that exceeding 100 requests/mo on Dropbox Sign API moves past published self-serve tiers and requires a custom vendor quote."
+      ],
+      "bullets": [
+        "Model your 12-month peak month rather than your average month; fixed tiers punish single-month seasonal spikes unless overage units are negotiated.",
+        "Compare the marginal cost of each extra document slot above your current cap — $4.17/env on Docusign Starter-to-Intermediate and $3.50/req on Dropbox Sign Essentials-to-Standard.",
+        "Remember that effective cost per document swings wildly inside fixed tiers whenever utilization sits between 40% and 65% of the ceiling.",
+        "Require written overage rates before signing any fixed-tier API agreement so accidental growth does not trigger an automatic tier upgrade."
+      ]
+    },
+    {
+      "heading": "SignWell, DocuSeal, eSignatures.com, and Anvil Etch Unit Economics",
+      "paragraphs": [
+        "Evaluating metered and prepaid options requires distinguishing between marginal rates, blended effective rates, and cash outlay. On SignWell API, the first 25 documents each month are free with a card on file. That creates a zero-dollar entry tier for low-volume MVPs sending 300 or fewer agreements per year. Above 25 documents/mo, the published rate starts at $0.85 per additional document and slides down toward $0.20 at high volume. Without intermediate bracket cutoffs published in our verified summary, responsible finance teams should budget conservatively at the $0.85 ceiling for billable volume until SignWell confirms exact tier discounts in writing.",
+        "Under that conservative $0.85 ceiling, 50 docs/mo on SignWell API costs at most $21.25/mo ($255/yr, $0.425 blended per doc because 25 are free). At 100 docs/mo, the upper-bound ceiling is $63.75/mo ($765/yr, $0.6375 blended). At 500 docs/mo, the upper-bound ceiling reaches $403.75/mo ($4,845/yr, $0.8075 blended) — though actual high-volume invoices would likely fall below that ceiling once SignWell's published sliding scale applies. By comparison, DocuSeal's flat $0.20/doc API meter produces linear predictability: $5/mo at 25 docs, $10/mo at 50 docs, $20/mo at 100 docs, and $100/mo ($1,200/yr) at 500 docs.",
+        "eSignatures.com sits between pure pay-as-you-go and enterprise commitments by trading upfront cash for permanent unit-price discounts. A $500 pack ($0.47/doc) buys roughly 1,063 full documents with no expiration clock. Moving up to a $1,000 pack ($0.45/doc) covers about 2,222 documents, and a $5,000 pack ($0.41/doc) covers roughly 12,195 documents. At very high scale, the $100,000 pack reaches $0.20/doc (500,000 documents), matching DocuSeal's flat per-document API rate only after committing six figures upfront. Meanwhile, Anvil Etch unbundles document assembly from signing: PDF fill costs $0.10, workflow submissions cost $1.00, and Etch e-sign packets cost $1.50. Stacking a PDF fill and an e-sign packet yields $1.60 per packet; stacking a workflow submission and an e-sign packet yields $2.50."
+      ],
+      "bullets": [
+        "Budget SignWell API at the $0.85 upper bound beyond 25 free docs/mo until you lock exact discounted bracket cutoffs in a written quote.",
+        "Distinguish upfront cash outlay from annual P&L consumption when purchasing eSignatures.com prepaid packs, because unused balances carry forward indefinitely.",
+        "Check whether your engineering stack actually needs automated PDF generation or workflow orchestration before paying Anvil Etch add-on fees alongside signing.",
+        "Confirm minimum card charges, invoice billing thresholds, and credit-refund rules if a prepaid vendor changes terms or shuts down an integration."
+      ]
+    },
+    {
+      "heading": "Flat Whitelabel Platforms and Hybrid Web-Plus-API Options",
+      "paragraphs": [
+        "Once document volume passes roughly 1,000 agreements per month, flat unlimited platforms start outperforming per-document meters and legacy API staircases. Documenso Platform lists $250/mo ($3,000/yr) with unlimited documents, unlimited users, and whitelabel embedding. Divide $250/mo by monthly volume to see the operating leverage: $2.50/doc at 100/mo, $1.00/doc at 250/mo, $0.50/doc at 500/mo, $0.25/doc at 1,000/mo, and $0.20/doc at exactly 1,250/mo (15,000 docs/yr).",
+        "That 1,250 docs/mo figure is the exact algebraic break-even point between Documenso Platform ($250/mo flat) and DocuSeal API metered ($0.20/doc). Below 1,250 docs/mo, DocuSeal's flat $0.20/doc meter costs less in pure API fees. Above 1,250 docs/mo, Documenso Platform becomes cheaper per signature — reaching $0.10/doc at 2,500 docs/mo — while also removing per-user seat fees for internal staff who manage templates or check completion status. Verify any fair-use rate limits or email-sending caps on unlimited plans in writing before signing.",
+        "Teams that need both a full employee web portal and API access should also examine hybrid plans. Documenso Teams costs $40/mo ($480/yr) for 5 users plus $8/mo per extra user (so 10 users cost $80/mo or $960/yr). BoldSign advertises Web & API across Growth ($5/user/mo), Business ($15/user/mo), and Premium ($99/mo unlimited users, or $1,188/yr at the monthly rate). Because BoldSign's exact API envelope limits, overage rates, and whitelabel embedding inclusions vary by tier and are not enumerated in our verified base rates, treat BoldSign API quotas as verify-before-purchase and request written confirmation of API call limits."
+      ],
+      "bullets": [
+        "DocuSeal API ($0.20/doc) matches Documenso Platform ($250/mo) at exactly 1,250 docs/mo (15,000 docs/yr).",
+        "Whitelabel embedding matters commercially when end users expect your brand domain and styling rather than a third-party signing header.",
+        "Confirm fair-use clauses, concurrent API rate limits, and email deliverability SLA terms on any plan marketed as unlimited.",
+        "For hybrid teams combining staff web sends and API automation, compare one unified platform against running two separate vendor contracts."
+      ]
+    },
+    {
+      "heading": "Open-Source Self-Hosting: Zero License Fee Is Not Zero Cost",
+      "paragraphs": [
+        "Three notable vendors in the 2026 landscape offer $0-license self-hosted open-source editions: DocuSeal OSS, Documenso OSS, and OpenSign (AGPL). For engineering-heavy teams with strict internal hosting policies or very high volume exceeding tens of thousands of signatures annually, eliminating per-document vendor fees can look compelling on a spreadsheet.",
+        "However, zero license fee never means zero total cost of ownership. Self-hosting shifts compute instances, managed PostgreSQL databases, encrypted object storage, backups, TLS certificate rotation, transactional email delivery, uptime monitoring, dependency patching, and cryptographic signing-key management onto your internal payroll. Even modest ongoing engineering upkeep — for example, a handful of DevOps hours each month — quickly eclipses $100 to $300/mo in managed API fees for low- and mid-volume teams.",
+        "Licensing obligations also require legal review before deployment. OpenSign distributes its self-hosted edition under AGPL, which can introduce source-disclosure obligations if you modify the software and make it available over a network. Always have qualified legal counsel evaluate copyleft licenses, audit-trail defensibility, and data-retention controls before embedding self-hosted signing software into a commercial SaaS product."
+      ],
+      "bullets": [
+        "Self-hosting rarely saves money under 1,000 docs/mo once infrastructure and engineering maintenance hours are priced honestly.",
+        "Include transactional email reputation, DKIM/SPF setup, bounce handling, and malware/PDF sanitization in your self-hosted cost sheet.",
+        "Check commercial vs open-source feature gaps (such as SSO, custom branding, or audit exports) before assuming OSS includes parity with paid Cloud plans.",
+        "Route AGPL or other copyleft self-hosted licenses through qualified legal counsel prior to production SaaS deployment."
+      ]
+    },
+    {
+      "heading": "Seven Procurement Checks Before Signing an API Order Form",
+      "paragraphs": [
+        "Price sheets only tell part of the commercial story. Two APIs quoting the exact same $250/mo headline fee can deliver wildly different total costs over 24 months once add-ons, billing increments, renewal uplifts, and exit friction are factored in.",
+        "Use a short written pre-signature checklist before wiring an annual invoice or embedding a vendor SDK deep into your core product. Getting ambiguous billing details resolved during sales evaluation gives your team leverage that disappears immediately after go-live.",
+        "Remember that SMS authentication, identity-document checks, remote online notarization, HIPAA BAAs, custom SLAs, and dedicated SSO tiers almost always sit outside public base API pricing. Request those quotes separately as line items so Finance can compare apples to apples."
+      ],
+      "bullets": [
+        "Get written definitions of what consumes one billable envelope/request (including voids, corrections, reminders, and multi-file packets).",
+        "Confirm exact overage billing behavior: pay-per-extra-doc, hard API cutoff, or forced upgrade to the next annual subscription tier.",
+        "Separate base API fees from unquoted add-ons (SMS verification, notarization, SSO/SAML, custom support SLAs, and dedicated IP email).",
+        "Verify bulk export APIs and signed PDF + completion-certificate download rights before committing customer contracts to a vendor's storage.",
+        "Confirm sandbox environment access, API versioning stability, webhook retry behavior, and deprecation notice windows.",
+        "Negotiate a written annual renewal uplift cap and clear non-renewal notice deadline (avoid silent 60-to-90-day auto-renewal traps).",
+        "Verify billing currency, tax treatment, refund rules on unused prepaid credits, and payment terms (monthly card vs annual invoice)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: Verified 2026 E-Signature API & Embedded Platform Rates",
+      "headers": ["Vendor & Plan", "Pricing Model", "Published Base Rate", "Included Volume / Seats", "Overage / Notes"],
+      "rows": [
+        ["Docusign API Starter", "Fixed monthly tier", "$50/mo ($600/yr)", "40 env/mo (480/yr)", "Jump to Intermediate at 41/mo; overage quote-required"],
+        ["Docusign API Intermediate", "Fixed monthly tier", "$300/mo ($3,600/yr)", "100 env/mo (1,200/yr)", "Jump to Advanced at 101/mo; overage quote-required"],
+        ["Docusign API Advanced", "Fixed monthly tier", "$480/mo ($5,760/yr)", "Quote-required / verify cap", "Exact cap & overages require vendor quote"],
+        ["Dropbox Sign API Essentials", "Fixed monthly tier", "$75/mo ($900/yr)", "50 req/mo (600/yr)", "Jump to Standard at 51/mo; overage quote-required"],
+        ["Dropbox Sign API Standard", "Fixed monthly tier", "$250/mo ($3,000/yr)", "100 req/mo (1,200/yr)", "Higher tiers & overages quote-required"],
+        ["SignWell API", "Free base + metered", "$0 up to 25/mo; then $0.85 down to $0.20/doc", "25 API docs/mo free (card on file)", "Exact mid-tier discount cutoffs require calculator/quote"],
+        ["DocuSeal API Metered", "Flat metered", "$0.20/doc", "No monthly minimum listed", "Cloud Pro UI optional ($20/user/mo or $200/yr)"],
+        ["Documenso Platform", "Flat unlimited", "$250/mo ($3,000/yr)", "Unlimited docs/users + whitelabel", "Verify fair-use & rate limits in writing"],
+        ["eSignatures.com", "Non-expiring prepaid", "$0.49 down to $0.20/doc", "API included, unlimited users", "Credits never expire; pack size sets rate"],
+        ["BoldSign Premium (Web & API)", "Flat unlimited users", "$99/mo ($1,188/yr at mo. rate)", "Unlimited users", "Growth $5 & Business $15/user/mo; API cap verify/quote"],
+        ["Anvil Etch", "Modular per-event", "$1.50/packet (+$0.10 fill, +$1.00 workflow)", "Free UI $0 (2 users)", "Verify combined packet workflow billing"],
+        ["OSS Self-Hosted (DocuSeal / Documenso / OpenSign)", "Self-hosted license", "$0 license fee", "Self-managed capacity", "Excludes hosting, email & ops labor; OpenSign AGPL"]
+      ]
+    },
+    {
+      "title": "Table 2: Annual Software Budget Across Monthly Volume Bands (USD)",
+      "headers": ["Plan", "25 Docs/Mo (300/yr)", "50 Docs/Mo (600/yr)", "100 Docs/Mo (1,200/yr)", "500 Docs/Mo (6,000/yr)", "Pricing Basis / Caveat"],
+      "rows": [
+        ["Docusign API", "$600/yr (Starter)", "$3,600/yr (Intermediate)", "$3,600/yr (Intermediate)", "Quote required (above 100/mo)", "Advanced is $5,760/yr; cap unverified"],
+        ["Dropbox Sign API", "$900/yr (Essentials)", "$900/yr (Essentials)", "$3,000/yr (Standard)", "Quote required (above 100/mo)", "Exceeds Standard 100 req/mo"],
+        ["SignWell API (upper bound)", "$0/yr", "$255/yr (ceiling)", "$765/yr (ceiling)", "$4,845/yr (ceiling)", "$0.85 over 25 free; discounts lower actual"],
+        ["DocuSeal API Metered", "$60/yr", "$120/yr", "$240/yr", "$1,200/yr", "Flat $0.20/doc; excludes OSS hosting"],
+        ["Documenso Platform", "$3,000/yr", "$3,000/yr", "$3,000/yr", "$3,000/yr", "Flat unlimited + whitelabel embedding"],
+        ["eSignatures.com (consumed)", "$147/yr ($0.49)", "$294/yr ($0.49)", "$564/yr ($0.47)", "$2,460–$2,580/yr ($0.41–$0.43)", "Cash pack outlay differs; never expires"],
+        ["Anvil Etch (sign only)", "$450/yr", "$900/yr", "$1,800/yr", "$9,000/yr", "$1.50/packet; fill (+$0.10) & flow (+$1.00) extra"],
+        ["Self-Hosted OSS", "$0 license + ops", "$0 license + ops", "$0 license + ops", "$0 license + ops", "Hosting, backup & dev time unquoted"]
+      ]
+    },
+    {
+      "title": "Table 3: eSignatures.com Non-Expiring Prepaid Credit Schedule",
+      "headers": ["Prepaid Pack (USD)", "Unit Rate / Doc", "Approx. Full Docs Covered", "Annual Fit Example"],
+      "rows": [
+        ["$50–$100", "$0.49", "102 to 204 docs", "Early prototype or sporadic legal sends"],
+        ["$500", "$0.47", "1,063 docs", "Small SaaS under 90 docs/mo"],
+        ["$1,000", "$0.45", "2,222 docs", "120–185 docs/mo steady onboarding"],
+        ["$2,000", "$0.43", "4,651 docs", "Growth team near 380 docs/mo"],
+        ["$5,000", "$0.41", "12,195 docs", "500–1,000 docs/mo (multi-year buffer)"],
+        ["$10,000", "$0.33", "30,303 docs", "High-volume recruiting or leasing"],
+        ["$20,000", "$0.28", "71,428 docs", "Multi-brand B2B portal scale"],
+        ["$50,000", "$0.25", "200,000 docs", "Enterprise transaction platform"],
+        ["$100,000", "$0.20", "500,000 docs", "Matches flat $0.20/doc meter at huge prepay"]
+      ]
+    },
+    {
+      "title": "Table 4: Tier Step-Jump Penalties & Key Break-Even Thresholds",
+      "headers": ["Comparison / Threshold", "Exact Arithmetic", "Resulting Metric", "Budget Implication"],
+      "rows": [
+        ["Docusign Starter → Intermediate", "($300 − $50) ÷ (100 − 40 env)", "$4.17 per extra env/mo slot", "6x monthly jump at envelope #41 (+$3,000/yr)"],
+        ["Docusign Intermediate at 41 env/mo", "$300 ÷ 41 env", "$7.32 effective per envelope", "Wait or negotiate overage before upgrading"],
+        ["Dropbox Sign Essentials → Standard", "($250 − $75) ÷ (100 − 50 req)", "$3.50 per extra req/mo slot", "3.33x monthly jump at request #51 (+$2,100/yr)"],
+        ["Dropbox Sign Standard at 51 req/mo", "$250 ÷ 51 req", "$4.90 effective per request", "High unit penalty inside 51–70 req/mo band"],
+        ["DocuSeal $0.20 vs Documenso Platform", "$250 ÷ $0.20", "1,250 docs/mo (15,000/yr)", "Meter wins below; flat whitelabel wins above"],
+        ["DocuSeal Cloud Pro monthly vs annual", "($20 × 12) − $200", "Save $40/user/yr (16.67%)", "Annual prepay equals $16.67/user/mo"]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Worked Scenario: B2B SaaS Team Growing from 120 to 500 Embedded Docs/Mo",
+    "summary": "A B2B HR software vendor embeds vendor-onboarding agreements inside its customer portal. Current production volume is 120 agreements/mo (1,440/yr), with Year 2 forecasted at 500 agreements/mo (6,000/yr). Eight internal staff occasionally inspect completed agreements. Comparing verified 2026 public rates highlights how tier cliffs diverge sharply from metered options across Year 1 and Year 2 (all figures exclude taxes, SMS, notarization, and ops labor).",
+    "rows": [
+      ["DocuSeal API Metered ($0.20/doc)", "Y1 (1,440): 1,440 × $0.20 = $288/yr. Y2 (6,000): 6,000 × $0.20 = $1,200/yr. Lowest cash spend at both stages before ops/UI needs."],
+      ["eSignatures.com (non-expiring packs)", "Y1 consumed at $0.45 ($1,000 pack): 1,440 × $0.45 = $648 ($352 credit remains). Y2 consumed at $0.41 ($5,000 pack): 6,000 × $0.41 = $2,460 (or $2,580 at $0.43 rate)."],
+      ["SignWell API (upper-bound ceiling)", "Y1 (95 billable/mo × $0.85 × 12) = $969/yr ceiling. Y2 (475 billable/mo × $0.85 × 12) = $4,845/yr ceiling. Actual spend drops if volume discounts apply."],
+      ["Anvil Etch (packet only vs PDF fill)", "Y1 sign-only (1,440 × $1.50) = $2,160/yr; with $0.10 fill ($1.60/packet) = $2,304/yr. Y2 sign-only (6,000 × $1.50) = $9,000/yr."],
+      ["Documenso Platform (whitelabel)", "Y1 & Y2 flat $250/mo = $3,000/yr regardless of 8 internal users. Unit cost drops from $2.08/doc (Y1) to $0.50/doc (Y2)."],
+      ["Docusign API (fixed tier)", "120/mo already exceeds Intermediate (100 env/mo, $3,600/yr). Next published tier is Advanced at $480/mo ($5,760/yr); exact envelope cap & Y2 at 500/mo are quote-required."],
+      ["Dropbox Sign API (fixed tier)", "120/mo exceeds Standard (100 req/mo, $3,000/yr). Both Y1 and Y2 require custom vendor quotes above 100 req/mo."],
+      ["Self-Hosted OSS (DocuSeal/Documenso/OpenSign)", "$0 license fee in Y1 and Y2, but server hosting, transactional email, backups, upgrades, and DevOps hours are unquoted and must be added before comparing."]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Why does Docusign API jump from $50/mo to $300/mo at envelope 41?",
+      "a": "Docusign publishes Starter at $50/mo for 40 envelopes/mo and Intermediate at $300/mo for 100 envelopes/mo. That structure prices fixed capacity bands rather than smooth per-document overages, adding $250/mo ($3,000/yr) for 60 additional envelope slots ($4.17 per extra slot). Teams hovering around 41–70 envelopes/mo should either request written overage rates or compare metered APIs."
+    },
+    {
+      "q": "What is SignWell API's exact rate between $0.85 and $0.20 per document?",
+      "a": "SignWell states that the first 25 API documents each month are free with a card on file, followed by $0.85 per document sliding down to $0.20 per document at high volume. Because exact intermediate volume brackets are not included in our verified summary, budget conservatively at $0.85 per billable document until you verify your exact monthly tier on SignWell's live calculator or obtain a written quote."
+    },
+    {
+      "q": "At what volume does Documenso Platform beat DocuSeal's $0.20/doc API meter?",
+      "a": "Mathematically, $250/mo divided by $0.20/doc equals exactly 1,250 documents per month (15,000 per year). Below that line, DocuSeal's flat metered fee is lower on pure API spend. Above that line, Documenso Platform delivers lower unit cost plus unlimited internal users and whitelabel embedding — assuming your usage complies with fair-use and rate limits confirmed in writing."
+    },
+    {
+      "q": "How should Finance account for eSignatures.com non-expiring prepaid packs?",
+      "a": "Separate cash outlay from P&L expense. For example, paying $1,000 upfront locks the $0.45/doc tier (~2,222 docs). If your team sends 1,440 docs in Year 1, Year 1 consumed cost is $648 and $352 remains as a non-expiring credit balance for Year 2. Confirm refund and account-closure terms in writing before purchasing very large $10,000–$100,000 packs."
+    },
+    {
+      "q": "Does BoldSign Premium ($99/mo unlimited users) include unlimited API envelopes?",
+      "a": "Do not assume unlimited users means unlimited API volume. While BoldSign lists Growth ($5/user/mo), Business ($15/user/mo), and Premium ($99/mo unlimited users) for Web & API, specific API envelope caps, overage rates, and embedding terms require checking BoldSign's live plan details and confirming in writing before committing production traffic."
+    },
+    {
+      "q": "Is OpenSign or DocuSeal self-hosted OSS free for commercial SaaS embedding?",
+      "a": "Both list a $0 license fee for self-hosted open-source deployment, but hosting infrastructure, backups, monitoring, email delivery, and engineering maintenance are never free. In addition, OpenSign uses the AGPL license, which can carry source-code disclosure duties when modified software is delivered over a network. Have qualified legal counsel review licensing terms before commercial rollout."
+    },
+    {
+      "q": "Do public API prices include SMS verification, notarization, or compliance certification?",
+      "a": "No. Verified public API rates reflect base software access and listed document quotas only. Sales taxes, VAT/GST, SMS identity verification, remote online notarization, custom SLAs, and SSO/SAML upgrades generally require separate written quotes. No pricing table or guide constitutes legal advice or ESIGN, UETA, or eIDAS compliance certification."
+    }
+  ],
+  "sources": [
+    { "label": "Docusign API Plans & Pricing", "url": "https://www.docusign.com/products-and-pricing/api-plans" },
+    { "label": "Dropbox Sign API Pricing", "url": "https://sign.dropbox.com/products/dropbox-sign-api/pricing" },
+    { "label": "SignWell API Pricing", "url": "https://www.signwell.com/api-pricing/" },
+    { "label": "DocuSeal Pricing", "url": "https://www.docuseal.com/pricing" },
+    { "label": "Documenso Pricing", "url": "https://documenso.com/pricing" },
+    { "label": "eSignatures.com Pricing", "url": "https://esignatures.com/pricing" },
+    { "label": "BoldSign Pricing", "url": "https://boldsign.com/pricing/" },
+    { "label": "Anvil Etch Pricing", "url": "https://www.useanvil.com/pricing/" },
+    { "label": "OpenSign Pricing", "url": "https://www.opensignlabs.com/pricing" },
+    { "label": "Docusign Web Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "Dropbox Sign Web Pricing", "url": "https://sign.dropbox.com/products/dropbox-sign/pricing" },
+    { "label": "SignWell Web Pricing", "url": "https://www.signwell.com/pricing/" },
+    { "label": "Zoho Sign Pricing", "url": "https://www.zoho.com/sign/pricing.html" },
+    { "label": "Blueink Pricing", "url": "https://blueink.com/pricing/" },
+    { "label": "signNow Pricing", "url": "https://www.signnow.com/pricing" }
+  ]
+}

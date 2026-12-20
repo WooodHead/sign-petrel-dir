@@ -1,0 +1,236 @@
+{
+  "slug": "esignature-rfp-security-migration-checklist",
+  "title": "E-Signature RFP, Security & Migration Evaluation Checklist",
+  "summary": "30-day pilot scorecard covering signed PDF export, audit trails, SSO gating, and renewal caps.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 10,
+  "intro": [
+    "Switching or renewing an e-signature vendor looks deceptively simple until legal, security, finance, and operations all enter the room. Base seat prices on a marketing page rarely decide the real winner. Renewal escalation clauses, SSO/SAML tier gating, per-user envelope caps, bulk-export friction, and unquoted identity add-ons routinely outweigh headline savings by year two.",
+    "This checklist gives procurement leads, IT directors, and finance reviewers a structured, vendor-neutral framework to run a tight 30-day e-signature RFP and pilot. Every dollar benchmark below uses 2026-12-20 live-verified public vendor rates, while security, retention, export, and SSO capabilities are framed as written proof requirements rather than unverified assumptions about any specific vendor.",
+    "Disclaimer: USD estimates in this guide are for internal software budgeting only and rely on public vendor pricing pages checked on 2026-12-20. They exclude sales taxes, VAT/GST, SMS identity verification, notarization, custom integrations, self-hosting infrastructure, engineering maintenance labor, and custom negotiated add-ons. Written vendor quotes and executed order forms govern actual pricing. Nothing in this guide constitutes legal advice or ESIGN, UETA, or eIDAS compliance certification; consult qualified legal counsel before formal deployment."
+  ],
+  "sections": [
+    {
+      "heading": "Structuring an Apples-to-Apples E-Signature RFP",
+      "paragraphs": [
+        "Most RFPs fail before responses arrive because each vendor bids a different billing unit. One quotes 20 paid seats with a 100-envelope annual allowance per seat; another quotes a flat unlimited-user workspace; a third quotes prepaid non-expiring document credits. Force every bidder to complete one standardized pricing sheet showing Year 1, Year 2, and Year 3 totals for your exact headcount, send distribution, and peak month.",
+        "Pay special attention to per-user versus pooled quota mechanics. Docusign Web Standard lists $30/user/mo with 100 envelopes per user per year, Blueink Standard lists $15/user/mo with 120 envelopes per user per year, and Zoho Sign Standard lists $10/user/mo with 25 envelopes per user per month. If two sales reps send 400 agreements each while eighteen colleagues send 20 each, total volume stays modest — yet uneven allocation can trigger overage charges or tier upgrades if quotas are enforced strictly per user rather than pooled across the account.",
+        "Require separate line-item quotes for every variable or gated extra so hidden fees never disappear into an annual estimate. SMS one-time passcode verification, identity-document checks, remote notarization, qualified seals, HIPAA Business Associate Agreements, sandbox accounts, SSO/SAML, SCIM provisioning, and premium support response SLAs should each be explicitly marked either Included at Base Rate or Quote Required with exact unit pricing."
+      ],
+      "bullets": [
+        "Distribute both total annual volume AND the top-5 heaviest senders' volumes so vendors cannot hide behind organization-wide averages.",
+        "Ask every bidder to state in writing whether envelope allowances pool across the account or expire individually per seat.",
+        "Require line-item disclosure for SMS verification, notarization, SSO/SAML, SCIM, API access, custom branding, and dedicated support.",
+        "Keep base license pricing, one-time implementation fees, and variable overage rates in three separate subtotal rows for finance review."
+      ]
+    },
+    {
+      "heading": "Security, Identity & Audit-Trail Evidence Questions",
+      "paragraphs": [
+        "Marketing badges are not security proof. Rather than trusting web checklists, require every finalist to attach written evidence under NDA before advancing past Week 2 of your pilot. Start with cryptographic integrity: ask how completed PDFs are hashed and sealed against post-signature alteration, and whether a third party can validate the seal independently inside standard PDF viewers without logging back into the vendor's cloud.",
+        "Next, inspect the completion certificate (audit trail) produced on a real test agreement. An operational audit record should show signer names, verified email addresses, timestamps with explicit time zones (UTC recommended), IP addresses, event chronology (created, sent, viewed, consented, signed, completed), and any authentication method used. Ask how long those audit logs stay downloadable after an agreement closes — and after your subscription ends.",
+        "Finally, verify identity-access gating before finalizing headcount pricing. Across the SaaS market, enterprise identity controls such as SAML SSO, SCIM user lifecycle sync, role-based access control, custom password policies, and regional data residency are frequently restricted to upper tiers or custom enterprise contracts. Do not assume a $10–$30/user/mo web plan includes SSO until the vendor confirms it in writing on your draft order form."
+      ],
+      "bullets": [
+        "Request current independent audit reports (such as SOC 2 Type II or ISO 27001, if maintained) under NDA, and check report scope and review period dates.",
+        "Verify TLS encryption in transit, encryption at rest standards, key-management ownership, and backup recovery objectives (RTO/RPO).",
+        "Confirm in writing whether SSO/SAML and SCIM provisioning are included in your quoted tier or trigger a quote-required Enterprise upgrade.",
+        "Ask for written data-residency options (US, EU, or regional storage), sub-processor lists, and security breach notification windows."
+      ]
+    },
+    {
+      "heading": "Exit Readiness: Exporting Signed PDFs & Audit Trails",
+      "paragraphs": [
+        "The single best way to prevent vendor lock-in is to test exiting during the free pilot — not three years later during a rushed cancellation notice window. Signed agreements often serve as tax, employment, lending, or vendor-audit records that must stay readable for seven to ten years or longer, regardless of whether you renew the software subscription.",
+        "During your pilot, send at least ten representative agreements (including multi-signer packets, attachments, declined documents, and voided drafts). Then execute an automated or bulk export using the exact tool your IT team would rely on at contract end. Verify that both the final signed PDF and its companion completion certificate export cleanly, keep predictable filenames, retain embedded or paired metadata (JSON or CSV index), and open cleanly in offline desktop PDF software.",
+        "Also verify post-termination access rules in the draft contract. Confirm whether your account retains read-only export access for 30, 60, or 90 days after non-renewal, whether bulk export APIs face strict throttling caps, and whether the vendor imposes a professional-services fee for mass extraction. Secure written confirmation of permanent data deletion timelines once your export finishes and checksums pass verification."
+      ],
+      "bullets": [
+        "Export a full batch of test PDFs plus audit certificates during the pilot and open them completely offline to verify seal readability.",
+        "Confirm whether metadata (envelope ID, sender, signer emails, completion timestamp, tags) exports in structured CSV or JSON format.",
+        "Document any API rate limits on historical archive downloads so IT can calculate how many hours a multi-year migration actually takes.",
+        "Put post-termination read-only export grace periods (minimum 30–60 days) and zero extraction surcharges into the signed order form."
+      ]
+    },
+    {
+      "heading": "Negotiating Renewal Caps, True-Ups & Contract Terms",
+      "paragraphs": [
+        "Introductory Year 1 pricing can evaporate quickly through compounding annual uplifts and asymmetric seat rules. Consider a modest $7,200/yr starting contract — equal to 20 seats of Docusign Web Standard at $30/user/mo billed across 12 months. Without a written renewal cap, an illustrative 5% annual increase lifts Year 2 to $7,560 and Year 3 to $7,938 (total $22,698, adding $1,098 over flat billing). An 8% annual increase raises Year 3 to $8,398.08 (3-year delta +$1,774.08). A 12% increase raises Year 3 to $9,031.68 (3-year delta +$2,695.68).",
+        "Seat flexibility matters equally when headcount shifts. Check whether adding seats mid-term prorates fairly while reducing seats requires waiting until annual renewal — and verify the exact calendar deadline for downgrade or non-renewal notices. Missing a 60-day or 90-day opt-out notice routinely locks finance teams into an unwanted extra year at undiscounted list price.",
+        "For usage-based or envelope-capped tiers, negotiate explicit overage unit pricing and avoid automatic forced-tier upgrades on one-off volume spikes. Ask whether unused prepaid credits expire (eSignatures.com explicitly states credits never expire; many competitors wipe unused monthly allowances) and lock written SLA credit or termination-for-cause language if core sending uptime fails repeatedly."
+      ],
+      "bullets": [
+        "Request a written annual renewal increase cap (commonly 0%–5%) tied to the initial discounted unit price, not retail list pricing.",
+        "Track auto-renewal opt-out deadlines inside a shared finance calendar at least 30 days ahead of the contract's stated notice window.",
+        "Confirm written overage charges per envelope before signing so a seasonal quarter never triggers an unbudgeted annual tier jump.",
+        "Verify seat-reduction rights at renewal, prorated mid-term additions, and exact refund rules on any unused prepaid credit balances."
+      ]
+    },
+    {
+      "heading": "Open-Source & Self-Hosted Security Responsibilities",
+      "paragraphs": [
+        "Several RFP shortlists now include $0-license self-hosted open-source options: DocuSeal OSS, Documenso OSS, and OpenSign (AGPL). Removing vendor SaaS lock-in and storing signed PDFs strictly inside your own VPC can align cleanly with internal security standards — especially when paired with in-house engineering teams who already manage production cloud clusters.",
+        "However, self-hosting transfers every operational security control from the vendor's team to yours. Your organization becomes responsible for operating system patching, container vulnerability scanning, TLS certificates, encrypted database backups, quarterly restore drills, SMTP/DKIM email delivery integrity, rate limiting against phishing abuse, and cryptographic key protection.",
+        "Also verify license terms before redistributing or customizing code. OpenSign distributes its self-hosted software under AGPL, which can create disclosure obligations if modified code is offered to external users over a network. Run open-source deployments through both internal InfoSec review and qualified legal counsel, and price internal engineering maintenance hours honestly alongside paid Cloud rates such as DocuSeal Cloud Pro ($20/user/mo or $200/yr) or Documenso Teams ($40/mo for 5 users, +$8/extra)."
+      ],
+      "bullets": [
+        "Assign a named internal owner for security patching, database backups, TLS rotation, and audit-log integrity before approving OSS.",
+        "Run a real backup-and-restore drill during the 30-day pilot to confirm signed documents and completion logs recover intact.",
+        "Verify whether SSO, custom branding, or enterprise audit dashboards require a paid license on top of the OSS edition.",
+        "Have legal counsel assess AGPL obligations before modifying or exposing OpenSign to outside clients over a network."
+      ]
+    },
+    {
+      "heading": "The 30-Day Pilot Execution Plan",
+      "paragraphs": [
+        "Never migrate 100% of company contracts on a single Friday. A disciplined 30-day pilot validates both legal/security assumptions and day-to-day signer friction before any old subscription is cancelled.",
+        "Select three to five real document archetypes that cover 80% of your operational complexity: for example, a single-signer NDA, a two-party master services agreement with sequential routing, an HR offer letter with required fillable fields, and an embedded API workflow (if applicable). Keep pilot volume low and reversible while preserving your existing vendor in parallel.",
+        "Assign clear exit criteria to each week so the evaluation cannot stall in endless demos. If a finalist fails bulk export testing, refuses written answers on SSO tier pricing, or exhibits severe mobile signing errors during Week 3, remove it early and concentrate legal review on the remaining finalists."
+      ],
+      "bullets": [
+        "Week 1 (Inventory & Baseline): Catalog top active templates, count true active senders vs viewers, record peak monthly volume, and pull renewal opt-out dates.",
+        "Week 2 (Security, Identity & API): Collect NDA security packets, confirm SSO/SAML pricing in writing, test webhook delivery and sandbox isolation.",
+        "Week 3 (Real Signer & Export Test): Route real test agreements on iOS/Android mobile browsers, test declines/reassignments, and run a full bulk PDF + audit export.",
+        "Week 4 (Scorecard & Commercial Lock): Score all finalists on the 100-point rubric, request best-and-final written quotes with renewal caps, and finalize migration runbooks."
+      ]
+    },
+    {
+      "heading": "Weighted RFP Scorecard & Stakeholder Sign-Off",
+      "paragraphs": [
+        "Unstructured committee votes favor whichever vendor had the slickest sales demo. Weight your rubric before seeing vendor scores so Cost, Security, and Exit Readiness retain proper leverage. The recommended 100-point model below assigns 30 points to 3-Year Total Cost & Renewal Protection, 25 points to Security/Audit Evidence & Identity Controls, 15 points to Export Portability & Exit Terms, 15 points to Signer & Sender Usability, and 15 points to API/Integration Fit & Support Terms.",
+        "Pair numerical scores with hard pass-or-fail gates. Any vendor that refuses written confirmation of completed-PDF bulk export, omits audit-certificate validation details, hides mandatory SSO/add-on fees until post-pilot invoicing, or declines a written renewal notice window should fail automatically regardless of headline seat price.",
+        "Keep a permanent archive of the signed evaluation memo, vendor NDA security replies, and final written quote alongside your executed order form. Three years later, that single packet lets finance and legal renew or re-bid in days instead of rebuilding requirements from scratch."
+      ],
+      "bullets": [
+        "Lock category weights in writing with Finance, Security, Legal, and Operations before vendor demos begin.",
+        "Treat bulk PDF + audit-trail export verification and written security-tier pricing as non-negotiable pass/fail requirements.",
+        "Record internal migration labor (template rebuilds, API rewiring, staff training) separately from software quotes when calculating break-even months.",
+        "Verify legal sign-off on contract wording and disclaimer text before sending any live customer agreements."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: RFP Requirement Matrix (Commercial, Security & Exit Clauses)",
+      "headers": ["Clause / Control", "Priority", "Required Written Proof", "Budget Status"],
+      "rows": [
+        ["Seat vs pooled quota definition", "Mandatory", "Order form schedule defining env/user vs pooled caps", "Base license"],
+        ["Overage unit rate & spike policy", "Mandatory", "Written per-doc charge; no forced auto-tier jump", "Variable overage"],
+        ["Annual renewal uplift cap", "Mandatory", "Written % cap anchored to Year 1 unit price", "Contract term"],
+        ["Non-renewal notice window", "Mandatory", "Explicit calendar days + opt-out email target", "Contract term"],
+        ["Completed PDF tamper-evident seal", "Mandatory", "Sample signed PDF tested offline in reader", "Verify included"],
+        ["Audit trail / completion certificate", "Mandatory", "Sample certificate with UTC timestamps, IP, events", "Verify included"],
+        ["SSO/SAML & SCIM provisioning", "Tier-dependent", "Written confirmation of tier requirement & fee", "Often quote-required"],
+        ["Independent security report (SOC 2/ISO)", "Mandatory (B2B)", "Current report under NDA + scope/period dates", "Verify availability"],
+        ["Data residency & sub-processor list", "Mandatory (regulated)", "Written storage region & change-notice policy", "Often quote-required"],
+        ["SMS verification / notarization / seals", "Optional / Conditional", "Unit rate card separate from base license", "Quote-required"],
+        ["Bulk PDF + audit + metadata export", "Mandatory", "Successful pilot test download (CSV/JSON + PDFs)", "Verify zero exit fee"],
+        ["Post-termination export grace period", "Mandatory", "Minimum 30–60 days read-only access + deletion cert", "Contract term"]
+      ]
+    },
+    {
+      "title": "Table 2: 20-Seat Organization Benchmark (Verified 2026 Public Rates)",
+      "headers": ["Vendor & Plan", "Pricing Formula", "Monthly (20 Seats)", "Annual (20 Seats)", "Quota / Key Caveat"],
+      "rows": [
+        ["Docusign Web Standard", "20 × $30/user/mo", "$600/mo", "$7,200/yr", "100 env/user/yr (verify pooled vs per-seat)"],
+        ["Docusign Web Business Pro", "20 × $45/user/mo", "$900/mo", "$10,800/yr", "Env cap & SSO tier verify/quote-required"],
+        ["Dropbox Sign Web Standard", "20 × $25/user/mo (min 2 seats)", "$500/mo", "$6,000/yr", "Essentials is 1 seat ($15/mo); verify caps"],
+        ["Blueink Standard", "20 × $15/user/mo", "$300/mo", "$3,600/yr", "120 env/user/yr (2,400 total if pooled)"],
+        ["Blueink Business Pro", "20 × $30/user/mo", "$600/mo", "$7,200/yr", "Confirm exact features & add-ons in quote"],
+        ["Zoho Sign Standard / Pro / Ent", "20 × $10 / $16 / $22", "$200 / $320 / $440", "$2,400 / $3,840 / $5,280", "Standard: 25 env/user/mo; check higher caps"],
+        ["BoldSign Growth / Business", "20 × $5 / $15", "$100 / $300", "$1,200 / $3,600", "Verify API/template quotas in writing"],
+        ["BoldSign Premium", "Flat unlimited users", "$99/mo", "$1,188/yr", "Verify send limits, SSO & overages"],
+        ["SignWell Web Business", "$30 (3 seats) + 17 × $12", "$234/mo", "$2,808/yr", "Free is 3 docs/mo; Light $10/mo"],
+        ["Documenso Teams", "$40 (5 users) + 15 × $8", "$160/mo", "$1,920/yr", "Platform unlimited whitelabel is $250/mo"],
+        ["DocuSeal Cloud Pro", "20 × $20/mo (or $200/yr)", "$400/mo (mo.)", "$4,000/yr (ann.) / $4,800 (mo.)", "Annual saves $800/yr (16.67%)"],
+        ["signNow Bus / Prem / Ent", "20 × $8 / $15 / $30", "$160 / $300 / $600", "$1,920 / $3,600 / $7,200", "Site License alt: $1.50/invite ($2,700 at 1,800)"],
+        ["eSignatures.com (1,800 docs/yr)", "$0.45/doc ($1,000 pack)", "~$67.50 avg consumed", "$810 consumed ($1,000 pack)", "Credits never expire; $190 rolls to Y2"],
+        ["DocuSeal API Metered (1,800/yr)", "1,800 × $0.20/doc", "$30/mo avg", "$360/yr", "API metered only; UI/ops needs separate"]
+      ]
+    },
+    {
+      "title": "Table 3: 30-Day Pilot Milestones, Test Cases & Exit Criteria",
+      "headers": ["Phase", "Core Actions", "Concrete Test Cases", "Pass / Exit Gate"],
+      "rows": [
+        ["Week 1: Inventory", "Audit active senders, templates, peak month, renewal date", "Tag top-5 senders & 3–5 highest-value forms", "Signed baseline sheet + opt-out date logged"],
+        ["Week 2: Security & API", "Collect NDA docs, confirm SSO/SMS quotes, test sandbox", "Verify SSO/RBAC, webhook retry, API auth", "Zero unquoted mandatory security blockers"],
+        ["Week 3: Signer & Exit", "Run live test flows + execute full archive export", "iOS/Android sign, decline, void, bulk PDF+CSV", "Offline PDF seal & audit trail pass check"],
+        ["Week 4: Commercial Lock", "Score rubric, run BAFO quotes, finalize cutover plan", "Compare 3-yr TCO + renewal cap + export SLA", "Written order form approved by Legal & Finance"]
+      ]
+    },
+    {
+      "title": "Table 4: 100-Point E-Signature RFP Evaluation Scorecard",
+      "headers": ["Evaluation Category", "Weight", "What Strong Evidence Looks Like", "Automatic Fail Trigger"],
+      "rows": [
+        ["3-Year TCO & Renewal Protection", "30 pts", "All-in quote, pooled clarity, 0%–5% uplift cap", "Hides mandatory add-on or overage fee"],
+        ["Security, Audit & Identity Controls", "25 pts", "NDA audit report, verifiable seal, clear SSO price", "Refuses written security/retention reply"],
+        ["Export Portability & Exit Terms", "15 pts", "Tested bulk PDF + CSV/JSON export, 30–60d grace", "Charges punitive exit fee or blocks export"],
+        ["Signer & Sender Usability", "15 pts", "Fast mobile signing, clean routing & reminders", "Signers abandon due to login/UI errors"],
+        ["API / Integration Fit & Support", "15 pts", "Clean docs, sandbox, webhook stability, SLA", "Unverified API caps forcing silent tier jump"]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Worked Scenario: 20-Seat Operations Team Sending 1,800 Docs/Yr",
+    "summary": "A 20-seat mid-market operations team currently renews a $7,200/yr web e-signature contract (modeled on Docusign Web Standard at 20 × $30/user/mo × 12) and sends 1,800 documents/yr (150/mo, averaging 90 env/user/yr, though 4 power users send more than 100/yr each). Below is the exact 3-year budget impact comparing renewal escalation against verified public alternatives (excludes taxes, SMS verification, notarization, SSO upgrades, and unquoted internal migration labor).",
+    "rows": [
+      ["Baseline flat ($7,200/yr)", "3 years without uplift: $7,200 × 3 = $21,600. Risk: power users above 100 env/yr trigger extra costs if quotas are strictly per seat."],
+      ["Escalation stress test (+5%/yr)", "Y1 $7,200 + Y2 $7,560 + Y3 $7,938 = $22,698 (+$1,098 above flat baseline)."],
+      ["Escalation stress test (+8%/yr)", "Y1 $7,200 + Y2 $7,776 + Y3 $8,398.08 = $23,374.08 (+$1,774.08 above flat baseline)."],
+      ["Escalation stress test (+12%/yr)", "Y1 $7,200 + Y2 $8,064 + Y3 $9,031.68 = $24,295.68 (+$2,695.68 above flat baseline)."],
+      ["Alternative: BoldSign Premium", "$99/mo unlimited users = $1,188/yr ($3,564 over 3 yrs flat). Saves $6,012/yr ($18,036 over 3 yrs) vs $7,200/yr baseline before add-ons/migration."],
+      ["Alternative: Documenso Teams", "$40 (5 users) + 15 × $8 = $160/mo = $1,920/yr ($5,760 over 3 yrs flat). Saves $5,280/yr vs baseline."],
+      ["Alternative: Zoho Sign Pro / SignWell Bus.", "Zoho Sign Pro: 20 × $16 = $320/mo ($3,840/yr). SignWell Business: $30 + 17 × $12 = $234/mo ($2,808/yr)."],
+      ["Alternative: eSignatures.com ($1,000 pack)", "1,800 docs × $0.45 = $810 consumed in Y1 ($190 non-expiring credit carries to Y2). Saves $6,390/yr consumed (88.75%) vs baseline; $6,200 Y1 cash delta."],
+      ["Alternative: DocuSeal Cloud Pro / API", "Cloud Pro annual: 20 × $200 = $4,000/yr (saves $800 vs monthly $4,800/yr). Pure API metered: 1,800 × $0.20 = $360/yr (UI/ops separate)."],
+      ["Migration sanity check", "Always subtract your estimated internal labor (rebuilding templates, re-testing webhooks, training 20 staff, exporting archive) before acting on Year 1 license savings."]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Does switching to a lower-cost e-signature vendor weaken legal enforceability?",
+      "a": "Price alone does not determine legal validity. Enforceability under laws such as ESIGN, UETA, or eIDAS depends on consent records, signer authentication, intent, tamper-evident PDF integrity, and durable audit-trail retention — plus local rules for excluded document types. Always have qualified legal counsel review your target workflow; this guide is not legal advice or compliance certification."
+    },
+    {
+      "q": "Why can a 20-seat org averaging 90 env/user/yr still hit a 100-env/user/yr cap?",
+      "a": "Because send volume is rarely uniform. If four contract coordinators send 250 agreements each (1,000 total) while sixteen occasional users send 50 each (800 total), the average stays at 90 — yet four seats blow past a strict per-seat 100-envelope cap. Always verify in writing whether vendor allowances pool across the entire account."
+    },
+    {
+      "q": "How do we verify SSO/SAML pricing before signing an RFP shortlist?",
+      "a": "Ask every bidder to answer one binary line item on your pricing matrix: Is SAML SSO and SCIM included at the quoted seat price, or does it require an Enterprise tier upgrade or separate add-on fee? Never rely on verbal assurance during a demo; require written confirmation inside the final quote or order form."
+    },
+    {
+      "q": "What should we check inside a vendor's bulk-export test during the 30-day pilot?",
+      "a": "Export at least ten varied agreements (signed, multi-party, declined, voided) and confirm you receive intact signed PDFs, readable completion certificates with UTC timestamps and IP logs, and a structured CSV or JSON index linking IDs and filenames. Open the files offline and check whether post-termination read-only access lasts at least 30–60 days with zero extraction surcharge."
+    },
+    {
+      "q": "What annual renewal increase cap is reasonable to ask for?",
+      "a": "Ask for a written 0%–5% annual renewal cap anchored specifically to your initial discounted unit price rather than the vendor's future list price. Even on a modest $7,200/yr contract, uncapped 12% annual increases add $2,695.68 in cumulative spend over just three years. Pair the cap with a calendar reminder 30 days ahead of the opt-out notice deadline."
+    },
+    {
+      "q": "When does open-source self-hosting win a security RFP?",
+      "a": "Self-hosted options like DocuSeal OSS, Documenso OSS, or OpenSign (AGPL) score well when an organization mandates strict VPC data custody, already staffs DevOps/security engineers to handle patching and backup drills, and sends high enough volume to outweigh maintenance hours. Review OpenSign's AGPL license with legal counsel if modifying code for external users."
+    },
+    {
+      "q": "Do these 20-seat public benchmarks include taxes, SMS codes, or migration labor?",
+      "a": "No. Every benchmark represents verified base software list rates checked on 2026-12-20 only. Sales taxes, VAT/GST, SMS identity verification, notarization, custom integrations, SSO/SAML upgrades, hosting labor, and internal migration effort sit outside public base pricing and must be added as separate budget lines before approving a final switch."
+    }
+  ],
+  "sources": [
+    { "label": "Docusign Web Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "Docusign API Plans & Pricing", "url": "https://www.docusign.com/products-and-pricing/api-plans" },
+    { "label": "Dropbox Sign Web Pricing", "url": "https://sign.dropbox.com/products/dropbox-sign/pricing" },
+    { "label": "Dropbox Sign API Pricing", "url": "https://sign.dropbox.com/products/dropbox-sign-api/pricing" },
+    { "label": "SignWell Web Pricing", "url": "https://www.signwell.com/pricing/" },
+    { "label": "SignWell API Pricing", "url": "https://www.signwell.com/api-pricing/" },
+    { "label": "DocuSeal Pricing", "url": "https://www.docuseal.com/pricing" },
+    { "label": "Documenso Pricing", "url": "https://documenso.com/pricing" },
+    { "label": "eSignatures.com Pricing", "url": "https://esignatures.com/pricing" },
+    { "label": "BoldSign Pricing", "url": "https://boldsign.com/pricing/" },
+    { "label": "Zoho Sign Pricing", "url": "https://www.zoho.com/sign/pricing.html" },
+    { "label": "OpenSign Pricing", "url": "https://www.opensignlabs.com/pricing" },
+    { "label": "Blueink Pricing", "url": "https://blueink.com/pricing/" },
+    { "label": "signNow Pricing", "url": "https://www.signnow.com/pricing" },
+    { "label": "Anvil Etch Pricing", "url": "https://www.useanvil.com/pricing/" }
+  ]
+}

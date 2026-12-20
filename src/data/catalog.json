@@ -1,0 +1,1555 @@
+[
+  {
+    "slug": "blueink",
+    "name": "Blueink",
+    "category": "Team e-signature",
+    "websiteUrl": "https://www.blueink.com/",
+    "sourceUrl": "https://blueink.com/",
+    "officialTitle": "Electronic Signature Software | Blueink eSignature",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://blueink.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Standard ($15, 120 env/user/yr) / Business Pro ($30)",
+      "kind": "seat-capped",
+      "amount": 15,
+      "unit": "user/mo",
+      "includedEnvelopesPerUserYr": 120,
+      "extraEnvEstimateUsd": 0,
+      "note": "Standard $15/user/mo ($180/yr) includes 120 envelopes/user/yr; Business Pro $30/user/mo."
+    }
+  },
+  {
+    "slug": "boldsign",
+    "name": "BoldSign",
+    "category": "Team e-signature",
+    "websiteUrl": "https://boldsign.com/",
+    "sourceUrl": "https://boldsign.com/",
+    "officialTitle": "Electronic Signature Software and API - BoldSign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://boldsign.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Growth ($5/user) / Business ($15/user) / Premium $99 flat",
+      "kind": "seat-cap-flat",
+      "amount": 15,
+      "unit": "user/mo",
+      "capFlat": 99,
+      "note": "Business $15/user/mo (unlimited envelopes) caps at Premium $99/mo flat unlimited users (7+ seats save!)."
+    }
+  },
+  {
+    "slug": "documenso",
+    "name": "Documenso",
+    "category": "Open source",
+    "websiteUrl": "https://documenso.com/",
+    "sourceUrl": "https://documenso.com/",
+    "officialTitle": "Documenso - The Open Source DocuSign Alternative",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://documenso.com/pricing",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Self-hosted $0 / Individual $25 / Teams $40 (5 users) / Platform $250",
+      "kind": "base-plus-seat",
+      "amount": 40,
+      "unit": "team/mo",
+      "includedSeats": 5,
+      "extraSeat": 8,
+      "note": "Open-source self-hosted $0 license. Cloud Teams $40/mo ($480/yr) covers 5 users + $8/extra; Platform $250/mo unlimited."
+    }
+  },
+  {
+    "slug": "documenso-api",
+    "name": "Documenso API",
+    "category": "Embedded API",
+    "websiteUrl": "https://docs.documenso.com/",
+    "sourceUrl": "https://docs.documenso.com/",
+    "officialTitle": "Documenso Docs | Documenso Docs",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://documenso.com/pricing",
+    "verifiedPrice": {
+      "plan": "Teams $40/mo (5 users) / Platform $250/mo (whitelabel)",
+      "kind": "flat-mo",
+      "amount": 250,
+      "unit": "API/mo",
+      "note": "Platform plan $250/mo ($3,000/yr) includes unlimited documents, users, API & whitelabel embedding."
+    }
+  },
+  {
+    "slug": "docuseal",
+    "name": "DocuSeal",
+    "category": "Open source",
+    "websiteUrl": "https://www.docuseal.com/",
+    "sourceUrl": "https://www.docuseal.com/",
+    "officialTitle": "DocuSeal | Open Source Document Signing",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.docuseal.com/pricing",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Self-hosted $0 / Cloud Pro $20/user/mo / API $0.20/doc",
+      "kind": "per-seat",
+      "amount": 16.67,
+      "unit": "user/mo",
+      "apiPerDoc": 0.2,
+      "note": "Self-hosted open source $0 license. Cloud Pro $20/mo or $200/yr ($16.67/mo); API metered at $0.20/doc."
+    }
+  },
+  {
+    "slug": "docuseal-api",
+    "name": "DocuSeal API",
+    "category": "Embedded API",
+    "websiteUrl": "https://www.docuseal.com/docs/api",
+    "sourceUrl": "https://www.docuseal.com/docs/api",
+    "officialTitle": "API Reference | DocuSeal Docs",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.docuseal.com/pricing",
+    "verifiedPrice": {
+      "plan": "API metered $0.20/doc (self-hosted free)",
+      "kind": "api-metered",
+      "amount": 0.2,
+      "unit": "per doc",
+      "freePerMo": 0,
+      "perDoc": 0.2,
+      "note": "Cloud API metered at $0.20 per completed signature request; self-hosted OSS free."
+    }
+  },
+  {
+    "slug": "docusign",
+    "name": "Docusign",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.docusign.com/",
+    "sourceUrl": "https://www.docusign.com/",
+    "officialTitle": "Docusign | #1 in Electronic Signature and Intelligent Agreement Management",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.docusign.com/products-and-pricing",
+    "verifiedPrice": {
+      "plan": "Personal / Standard (100 env/user/yr) / Business Pro",
+      "kind": "seat-capped",
+      "amount": 30,
+      "unit": "user/mo",
+      "includedEnvelopesPerUserYr": 100,
+      "extraEnvEstimateUsd": 0,
+      "note": "Standard $30/user/mo ($360/yr) caps at 100 envelopes/user/yr; Business Pro $45/user/mo; Personal $11/mo (5 env/mo)."
+    }
+  },
+  {
+    "slug": "docusign-api",
+    "name": "Docusign eSignature API",
+    "category": "Embedded API",
+    "websiteUrl": "https://developers.docusign.com/",
+    "sourceUrl": "https://developers.docusign.com/",
+    "officialTitle": "Docusign for Developers | Docusign | Documentation",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.docusign.com/products-and-pricing/api-plans",
+    "verifiedPrice": {
+      "plan": "Starter (40 env/mo) / Intermediate (100) / Advanced",
+      "kind": "api-tier",
+      "amount": 50,
+      "unit": "API/mo",
+      "tiers": [
+        [
+          40,
+          50
+        ],
+        [
+          100,
+          300
+        ],
+        [
+          500,
+          480
+        ]
+      ],
+      "note": "Annual upfront: Starter $50/mo (40 env/mo), Intermediate $300/mo (100 env/mo), Advanced $480/mo."
+    }
+  },
+  {
+    "slug": "dropbox-sign",
+    "name": "Dropbox Sign",
+    "category": "Team e-signature",
+    "websiteUrl": "https://sign.dropbox.com/",
+    "sourceUrl": "https://sign.dropbox.com/",
+    "officialTitle": "Dropbox Sign eSignature Agreements — Work Smarter",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+    "verifiedPrice": {
+      "plan": "Essentials ($15/1 seat) / Standard ($25/user, min 2)",
+      "kind": "seat-min",
+      "amount": 25,
+      "unit": "user/mo",
+      "minSeats": 2,
+      "soloAmount": 15,
+      "note": "Unlimited signature requests. Standard requires 2+ seats ($600/yr minimum)."
+    }
+  },
+  {
+    "slug": "dropbox-sign-api",
+    "name": "Dropbox Sign API",
+    "category": "Embedded API",
+    "websiteUrl": "https://sign.dropbox.com/products/dropbox-sign-api",
+    "sourceUrl": "https://sign.dropbox.com/products/dropbox-sign-api",
+    "officialTitle": "eSignature API from Dropbox Sign (Formerly HelloSign)",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://sign.dropbox.com/products/dropbox-sign-api/pricing",
+    "verifiedPrice": {
+      "plan": "Essentials (50 req/mo) / Standard (100 req/mo)",
+      "kind": "api-tier",
+      "amount": 75,
+      "unit": "API/mo",
+      "tiers": [
+        [
+          50,
+          75
+        ],
+        [
+          100,
+          250
+        ]
+      ],
+      "note": "Billed yearly: $75/mo ($900/yr) starts at 50 req/mo; $250/mo ($3,000/yr) starts at 100 req/mo."
+    }
+  },
+  {
+    "slug": "esignatures",
+    "name": "eSignatures.com",
+    "category": "Pay-per-envelope",
+    "websiteUrl": "https://esignatures.com/",
+    "sourceUrl": "https://esignatures.com/",
+    "officialTitle": "eSignatures.com",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://esignatures.com/pricing",
+    "verifiedPrice": {
+      "plan": "Pay-per-contract: $0.49 down to $0.20 (unlimited users)",
+      "kind": "pay-per-doc",
+      "amount": 0.49,
+      "unit": "per doc",
+      "perDoc": 0.49,
+      "note": "Prepaid credits never expire: $0.49 ($50–$100), $0.47 ($500), $0.45 ($1,000), $0.43 ($2,000), $0.41 ($5,000), $0.20 ($100k)."
+    }
+  },
+  {
+    "slug": "libresign",
+    "name": "LibreSign",
+    "category": "Open source",
+    "websiteUrl": "https://libresign.coop/",
+    "sourceUrl": "https://libresign.coop/",
+    "officialTitle": "LibreSign - Open Source Electronic Signature for Nextcloud",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://libresign.coop/",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open-source Nextcloud app ($0 license)",
+      "kind": "free-oss",
+      "amount": 0,
+      "unit": "open source",
+      "note": "Free self-hosted Nextcloud signing app; hosting excluded."
+    }
+  },
+  {
+    "slug": "nextcloud-sign",
+    "name": "Nextcloud Sign",
+    "category": "Open source",
+    "websiteUrl": "https://nextcloud.com/",
+    "sourceUrl": "https://nextcloud.com/",
+    "officialTitle": "Nextcloud - Open source content collaboration platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://nextcloud.com/pricing/",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open-source self-hosted workspace ($0 license)",
+      "kind": "free-oss",
+      "amount": 0,
+      "unit": "open source",
+      "note": "Free self-hosted deployment with signing add-ons; hosting excluded."
+    }
+  },
+  {
+    "slug": "opensign",
+    "name": "OpenSign",
+    "category": "Open source",
+    "websiteUrl": "https://www.opensignlabs.com/",
+    "sourceUrl": "https://www.opensignlabs.com/",
+    "officialTitle": "OpenSign™ | The Free &amp; OpenSource Alternative to Docusign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.opensignlabs.com/pricing",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open-source self-hosted (AGPL-3.0)",
+      "kind": "free-oss",
+      "amount": 0,
+      "unit": "open source",
+      "note": "Free self-hosted license; infrastructure and hosting labor excluded."
+    }
+  },
+  {
+    "slug": "proposify",
+    "name": "Proposify",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.proposify.com/",
+    "sourceUrl": "https://www.proposify.com/",
+    "officialTitle": "Proposal Software for Sales Teams | Proposify",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.proposify.com/pricing",
+    "verifiedPrice": {
+      "plan": "Build ($39/user/mo annual, $49 monthly)",
+      "kind": "per-seat",
+      "amount": 39,
+      "unit": "user/mo",
+      "note": "Unlimited proposals and signatures. $39/user/mo billed annually ($468/yr per seat)."
+    }
+  },
+  {
+    "slug": "qwilr",
+    "name": "Qwilr",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://qwilr.com/",
+    "sourceUrl": "https://qwilr.com/",
+    "officialTitle": "Interactive Proposals &amp; Analytics | Qwilr",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://qwilr.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Starter ($35/user) / Business ($55) / Enterprise ($75)",
+      "kind": "per-seat",
+      "amount": 35,
+      "unit": "user/mo",
+      "note": "Interactive sales proposals with e-sign billed annually."
+    }
+  },
+  {
+    "slug": "signaturely",
+    "name": "Signaturely",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://signaturely.com/",
+    "sourceUrl": "https://signaturely.com/",
+    "officialTitle": "Free, Legally Binding Electronic Signatures | Signaturely",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://signaturely.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Personal ($20/mo, 5 req) / Business ($40/user, unlimited)",
+      "kind": "per-seat",
+      "amount": 40,
+      "unit": "user/mo",
+      "note": "Annual billing saves 20% off $25/$50 monthly rates. Business includes unlimited templates & requests."
+    }
+  },
+  {
+    "slug": "signeasy",
+    "name": "Signeasy",
+    "category": "Team e-signature",
+    "websiteUrl": "https://signeasy.com/",
+    "sourceUrl": "https://signeasy.com/",
+    "officialTitle": "eSignature &amp; Intelligent Contract Management Platform | Signeasy",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://signeasy.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Personal ($7, 5 env) / Business ($14/seat, unlimited)",
+      "kind": "per-seat",
+      "amount": 14,
+      "unit": "user/mo",
+      "note": "Annual pricing: Business $14/user/mo with unlimited envelopes; Personal $7/mo (1 seat, 5 env/mo)."
+    }
+  },
+  {
+    "slug": "signnow",
+    "name": "signNow",
+    "category": "Team e-signature",
+    "websiteUrl": "https://www.signnow.com/",
+    "sourceUrl": "https://www.signnow.com/",
+    "officialTitle": "Electronic signature - Custom eSignature workflows | SignNow",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.signnow.com/pricing",
+    "verifiedPrice": {
+      "plan": "Business ($8) / Premium ($15) / Enterprise ($30)",
+      "kind": "per-seat",
+      "amount": 8,
+      "unit": "user/mo",
+      "note": "Billed annually. Site License available at $1.50 per signature invite for unlimited users."
+    }
+  },
+  {
+    "slug": "signwell",
+    "name": "SignWell",
+    "category": "Team e-signature",
+    "websiteUrl": "https://www.signwell.com/",
+    "sourceUrl": "https://www.signwell.com/",
+    "officialTitle": "Electronic Signature Software - SignWell",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.signwell.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Free (3 docs) / Light ($10, 1 seat) / Business ($30, 3 seats)",
+      "kind": "base-plus-seat",
+      "amount": 30,
+      "unit": "team/mo",
+      "includedSeats": 3,
+      "extraSeat": 12,
+      "note": "Unlimited documents on paid plans. Business covers 3 senders; extra senders $12/mo."
+    }
+  },
+  {
+    "slug": "signwell-api",
+    "name": "SignWell API",
+    "category": "Embedded API",
+    "websiteUrl": "https://www.signwell.com/api/",
+    "sourceUrl": "https://www.signwell.com/api/",
+    "officialTitle": "Scalable, Secure eSignature API With Predictable Pricing - SignWell",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.signwell.com/api-pricing/",
+    "verifiedPrice": {
+      "plan": "25 free/mo, then $0.85 down to $0.20/doc",
+      "kind": "api-metered",
+      "amount": 0.85,
+      "unit": "per doc",
+      "freePerMo": 25,
+      "perDoc": 0.85,
+      "note": "First 25 API docs/mo free with card on file; $0.85/doc sliding down to $0.20 at high volume."
+    }
+  },
+  {
+    "slug": "smartwaiver",
+    "name": "Smartwaiver",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.smartwaiver.com/",
+    "sourceUrl": "https://www.smartwaiver.com/",
+    "officialTitle": "Smartwaiver — Online Waiver Software That's Simple to Use",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.smartwaiver.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Basic $22 (100/mo) / Starter $60 (300) / Business $160 (1k) / Premium $205 (2.5k)",
+      "kind": "volume-tier",
+      "amount": 22,
+      "unit": "flat/mo",
+      "tiers": [
+        [
+          1200,
+          22
+        ],
+        [
+          3600,
+          60
+        ],
+        [
+          12000,
+          160
+        ],
+        [
+          30000,
+          205
+        ]
+      ],
+      "note": "Priced purely by monthly waivers collected (100 to 2,500/mo). Annual saves up to 20%."
+    }
+  },
+  {
+    "slug": "stirling-pdf",
+    "name": "Stirling-PDF",
+    "category": "Open source",
+    "websiteUrl": "https://www.stirling.com/",
+    "sourceUrl": "https://www.stirlingpdf.com/",
+    "officialTitle": "Stirling PDF - 46M+ Downloads",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.stirlingpdf.com/pricing",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open-source self-hosted PDF suite ($0 license)",
+      "kind": "free-oss",
+      "amount": 0,
+      "unit": "open source",
+      "note": "Free self-hosted PDF signing & editing suite; hosting excluded."
+    }
+  },
+  {
+    "slug": "xodo-sign",
+    "name": "Xodo Sign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://eversign.com/",
+    "sourceUrl": "https://xodosign.com/",
+    "officialTitle": "Xodo Sign (eversign) | Secure E-Signature Software &amp; API",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://xodosign.com/pricing",
+    "verifiedPrice": {
+      "plan": "Essentials ($10/user) / Professional ($16/user)",
+      "kind": "per-seat",
+      "amount": 10,
+      "unit": "user/mo",
+      "note": "Entry annual plan at $10/user/mo; Professional at $16/user/mo."
+    }
+  },
+  {
+    "slug": "zoho-sign",
+    "name": "Zoho Sign",
+    "category": "Team e-signature",
+    "websiteUrl": "https://www.zoho.com/sign/",
+    "sourceUrl": "https://www.zoho.com/sign/",
+    "officialTitle": "Complete digital signature solution for businesses - Zoho",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.zoho.com/sign/pricing.html",
+    "verifiedPrice": {
+      "plan": "Free (5 env) / Standard ($10, 25 env/user) / Pro ($16)",
+      "kind": "seat-capped",
+      "amount": 10,
+      "unit": "user/mo",
+      "includedEnvelopesPerUserYr": 300,
+      "extraEnvEstimateUsd": 0,
+      "note": "Standard $10/user/mo includes 25 envelopes/user/mo (300/user/yr); Professional $16/user/mo."
+    }
+  },
+  {
+    "slug": "visma-addo",
+    "name": "Addo Sign",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.addosign.com/en/",
+    "sourceUrl": "https://addosign.com/",
+    "officialTitle": "Addo Sign - Digital signing with e-signature and eID",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://addosign.com/prices/"
+  },
+  {
+    "slug": "agiloft",
+    "name": "Agiloft",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.agiloft.com/",
+    "sourceUrl": "https://www.agiloft.com/",
+    "officialTitle": "Agiloft: AI Contract Lifecycle Management Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.agiloft.com/"
+  },
+  {
+    "slug": "annature",
+    "name": "Annature",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.annature.com.au/",
+    "sourceUrl": "https://www.annature.com.au/",
+    "officialTitle": "Annature",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.annature.com.au/pricing"
+  },
+  {
+    "slug": "autenti",
+    "name": "Autenti",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://autenti.com/en/",
+    "sourceUrl": "https://autenti.com/en/",
+    "officialTitle": "Autenti: European Digital Trust Platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://autenti.com/en/pricing"
+  },
+  {
+    "slug": "autentique",
+    "name": "Autentique",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.autentique.com.br/",
+    "sourceUrl": "https://www.autentique.com.br/",
+    "officialTitle": "Autentique | Assine e Solicite Assinatura Digital de Documentos",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.autentique.com.br/planos"
+  },
+  {
+    "slug": "docusign-rooms",
+    "name": "Authentisign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.lwolf.com/operate/esignature",
+    "sourceUrl": "https://www.lwolf.com/products/authentisign",
+    "officialTitle": "Lone Wolf Authentisign | Real estate&#x27;s leading eSignature software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.lwolf.com/"
+  },
+  {
+    "slug": "better-proposals",
+    "name": "Better Proposals",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://betterproposals.io/",
+    "sourceUrl": "https://betterproposals.io/",
+    "officialTitle": "Better Proposals | Online Proposal Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://betterproposals.io/pricing/"
+  },
+  {
+    "slug": "bidsketch",
+    "name": "Bidsketch",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.bidsketch.com/",
+    "sourceUrl": "https://www.bidsketch.com/",
+    "officialTitle": "Bidsketch: Proposal Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.bidsketch.com/pricing"
+  },
+  {
+    "slug": "blue-notary",
+    "name": "BlueNotary",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://bluenotary.us/",
+    "sourceUrl": "https://bluenotary.us/",
+    "officialTitle": "BlueNotary | Secure Online Notarization in Minutes",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://bluenotary.us/pricing"
+  },
+  {
+    "slug": "boldsign-api",
+    "name": "BoldSign API",
+    "category": "Embedded API",
+    "websiteUrl": "https://boldsign.com/esignature-api/",
+    "sourceUrl": "https://boldsign.com/esignature-api/",
+    "officialTitle": "eSignature API for Developers – Fast and Secure by BoldSign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://boldsign.com/api-pricing/"
+  },
+  {
+    "slug": "bonsai-sign",
+    "name": "Bonsai",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.hellobonsai.com/",
+    "sourceUrl": "https://www.hellobonsai.com/",
+    "officialTitle": "Bonsai - Business management software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.hellobonsai.com/pricing"
+  },
+  {
+    "slug": "rightsignature",
+    "name": "Citrix RightSignature",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.rightsignature.com/",
+    "sourceUrl": "https://www.rightsignature.com/",
+    "officialTitle": "Citrix RightSignature",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.rightsignature.com/pricing"
+  },
+  {
+    "slug": "rfpio-sign",
+    "name": "ClientPoint",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.clientpoint.net/",
+    "sourceUrl": "https://www.clientpoint.net/",
+    "officialTitle": "Homepage | ClientPoint",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.clientpoint.net/pricing"
+  },
+  {
+    "slug": "cloudsign",
+    "name": "CloudSign",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.cloudsign.jp/",
+    "sourceUrl": "https://www.cloudsign.jp/",
+    "officialTitle": "クラウドサイン | 国内シェアNo.1の電子契約サービス",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.cloudsign.jp/price/"
+  },
+  {
+    "slug": "cobblestone",
+    "name": "CobbleStone Contract Insight",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.cobblestonesoftware.com/",
+    "sourceUrl": "https://www.cobblestonesoftware.com/",
+    "officialTitle": "Contract Management &amp; Procurement Software | CobbleStone Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.cobblestonesoftware.com/"
+  },
+  {
+    "slug": "cognitoforms",
+    "name": "Cognito Forms",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.cognitoforms.com/",
+    "sourceUrl": "https://www.cognitoforms.com/",
+    "officialTitle": "Free Online Form Builder With Workflow Automation",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.cognitoforms.com/pricing"
+  },
+  {
+    "slug": "concord",
+    "name": "Concord",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://concord.app/",
+    "sourceUrl": "https://www.concordnow.com/",
+    "officialTitle": "The contract harness · concord.app",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.concordnow.com/pricing/"
+  },
+  {
+    "slug": "contractworks",
+    "name": "ContractWorks",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.contractworks.com/",
+    "sourceUrl": "https://www.contractworks.com/",
+    "officialTitle": "Contract Management Software | ContractWorks",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.contractworks.com/"
+  },
+  {
+    "slug": "dtrust-sign",
+    "name": "D-Trust sign-me",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://cloud.sign-me.de/signature/start?ct=f647e94767ba1a&sts2=f33f0d58011864aa17af058938c0f45294f47a1733d21df9e3387f",
+    "sourceUrl": "https://www.sign-me.de/",
+    "officialTitle": "Startseite - sign-me | D-Trust GmbH",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.sign-me.de/"
+  },
+  {
+    "slug": "d4sign",
+    "name": "D4Sign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://d4sign.com.br/",
+    "sourceUrl": "https://d4sign.com.br/",
+    "officialTitle": "D4Sign │ Assinatura Eletrônica e Digital e Gestão de Contratos",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://d4sign.com.br/planos"
+  },
+  {
+    "slug": "pandadoc-cpq",
+    "name": "DealHub",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://dealhub.io/",
+    "sourceUrl": "https://dealhub.io/",
+    "officialTitle": "DealHub AI | Agentic CPQ Governed by Your Business Rules",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://dealhub.io/"
+  },
+  {
+    "slug": "digicert-sign",
+    "name": "DigiCert Document Trust",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.digicert.com/document-trust-manager",
+    "sourceUrl": "https://www.digicert.com/document-trust-manager",
+    "officialTitle": "DigiCert® Document Trust Manager | eSignatures &#x26; eSeals | DigiCert",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.digicert.com/"
+  },
+  {
+    "slug": "digio",
+    "name": "Digio",
+    "category": "Embedded API",
+    "websiteUrl": "https://www.digio.in/",
+    "sourceUrl": "https://www.digio.in/",
+    "officialTitle": "KYC, eSign, AML/CFT, NACH &amp; Payments APIs for Businesses | Digio",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.digio.in/"
+  },
+  {
+    "slug": "dochub",
+    "name": "DocHub",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.dochub.com/",
+    "sourceUrl": "https://www.dochub.com/",
+    "officialTitle": "Sign PDF Documents | DocHub",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.dochub.com/pricing"
+  },
+  {
+    "slug": "tally-sign",
+    "name": "DocuPipe Sign",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.docupipe.ai/",
+    "sourceUrl": "https://www.docupipe.ai/",
+    "officialTitle": "DocuPipe | AI Document Extraction",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.docupipe.ai/pricing"
+  },
+  {
+    "slug": "docu-sign-clm",
+    "name": "Docusign CLM",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.docusign.com/products/clm",
+    "sourceUrl": "https://www.docusign.com/products/clm",
+    "officialTitle": "Contract Lifecycle Management Software | Docusign CLM",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.docusign.com/products-and-pricing"
+  },
+  {
+    "slug": "dokobit",
+    "name": "Dokobit",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.dokobit.com/",
+    "sourceUrl": "https://www.dokobit.com/",
+    "officialTitle": "Dokobit",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.dokobit.com/pricing"
+  },
+  {
+    "slug": "dottedsign",
+    "name": "DottedSign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.dottedsign.com/",
+    "sourceUrl": "https://www.dottedsign.com/",
+    "officialTitle": "eSignature Solution for Seamless Workflows | DottedSign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.dottedsign.com/pricing"
+  },
+  {
+    "slug": "dubsado",
+    "name": "Dubsado",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.dubsado.com/",
+    "sourceUrl": "https://www.dubsado.com/",
+    "officialTitle": "Dubsado",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.dubsado.com/pricing"
+  },
+  {
+    "slug": "edicom",
+    "name": "EDICOM SignADoc",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://edicomgroup.com/",
+    "sourceUrl": "https://edicomgroup.com/",
+    "officialTitle": "EDICOM | Smart EDI &amp; e-Invoicing: Seamless Compliance for Global Businesses&nbsp;|&nbsp;EDICOM",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://edicomgroup.com/"
+  },
+  {
+    "slug": "emudhra",
+    "name": "eMudhra emSigner",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://emudhra.com/en-us/emsigner/",
+    "sourceUrl": "https://www.emsigner.com/",
+    "officialTitle": "eSignature Software &amp; Online Electronic Signature | emSigner - USA",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.emsigner.com/"
+  },
+  {
+    "slug": "esignlive",
+    "name": "eSignGenie",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.foxit.com/esign-pdf/",
+    "sourceUrl": "https://www.esigngenie.com/",
+    "officialTitle": "eSign Documents &amp; PDFs Free Online | Foxit eSign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.esigngenie.com/pricing/"
+  },
+  {
+    "slug": "fillout-sign",
+    "name": "Fillout",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.fillout.com/",
+    "sourceUrl": "https://www.fillout.com/",
+    "officialTitle": "Fillout | Forms that do it all",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.fillout.com/pricing"
+  },
+  {
+    "slug": "firma",
+    "name": "Firma",
+    "category": "Embedded API",
+    "websiteUrl": "https://firma.dev/",
+    "sourceUrl": "https://www.firma.dev/",
+    "officialTitle": "Electronic Signature API at Just €0.049 for Developers | Firma.dev",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.firma.dev/pricing"
+  },
+  {
+    "slug": "formstack-sign",
+    "name": "Formstack Sign",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.formstack.com/products/sign",
+    "sourceUrl": "https://www.formstack.com/products/sign",
+    "officialTitle": "E-Signature &amp; Digital Signature Software | Formstack Sign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.formstack.com/pricing"
+  },
+  {
+    "slug": "formswift",
+    "name": "FormSwift",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://formswift.com/lp/goodbye",
+    "sourceUrl": "https://formswift.com/",
+    "officialTitle": "FormSwift - Thank You",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://formswift.com/"
+  },
+  {
+    "slug": "foxit-esign",
+    "name": "Foxit eSign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.foxit.com/esign-pdf/",
+    "sourceUrl": "https://www.foxit.com/esign-pdf/",
+    "officialTitle": "eSign Documents &amp; PDFs Free Online | Foxit eSign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.foxit.com/esign-pdf/pricing/"
+  },
+  {
+    "slug": "signaturely-api",
+    "name": "Foxit eSign API",
+    "category": "Embedded API",
+    "websiteUrl": "https://www.foxit.com/api/esign-api/",
+    "sourceUrl": "https://www.foxit.com/esign-pdf/api/",
+    "officialTitle": "Enterprise eSign API for Embedded Signing | Foxit",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.foxit.com/esign-pdf/pricing/"
+  },
+  {
+    "slug": "fusesign",
+    "name": "FuseSign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.fusesign.com/",
+    "sourceUrl": "https://www.fusesign.com/",
+    "officialTitle": "FuseSign | Digital Signature Software for Accounting Firms",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.fusesign.com/pricing/"
+  },
+  {
+    "slug": "getaccept",
+    "name": "GetAccept",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.getaccept.com/",
+    "sourceUrl": "https://www.getaccept.com/",
+    "officialTitle": "GetAccept | Digital Sales Rooms &amp; Proposal Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.getaccept.com/pricing"
+  },
+  {
+    "slug": "getsign",
+    "name": "GetSign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://getsign.io/",
+    "sourceUrl": "https://getsign.io/",
+    "officialTitle": "GetSign: Your end-to-end AI document workflow on monday.com",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://getsign.io/"
+  },
+  {
+    "slug": "globalsign",
+    "name": "GlobalSign DSS",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.globalsign.com/en/document-signing",
+    "sourceUrl": "https://www.globalsign.com/en/digital-signatures",
+    "officialTitle": "Digital Signature Service | Sign Documents Securely Online",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.globalsign.com/"
+  },
+  {
+    "slug": "glosign",
+    "name": "Glosign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://glosign.com/",
+    "sourceUrl": "https://glosign.com/",
+    "officialTitle": "대한민국 1등 전자계약, 글로싸인",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://glosign.com/pricing"
+  },
+  {
+    "slug": "gmosign",
+    "name": "GMO Sign",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.gmosign.com/",
+    "sourceUrl": "https://www.gmosign.com/",
+    "officialTitle": "電子印鑑GMOサイン｜国内シェアNo.1の電子契約サービス",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.gmosign.com/price/"
+  },
+  {
+    "slug": "honeybook",
+    "name": "HoneyBook",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.honeybook.com/",
+    "sourceUrl": "https://www.honeybook.com/",
+    "officialTitle": "HoneyBook | AI-powered client relationship platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.honeybook.com/pricing"
+  },
+  {
+    "slug": "icertis",
+    "name": "Icertis",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.icertis.com/",
+    "sourceUrl": "https://www.icertis.com/",
+    "officialTitle": "Icertis: AI-Native Contract Management Software | Icertis",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.icertis.com/"
+  },
+  {
+    "slug": "proposaland",
+    "name": "Ignition",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.ignitionapp.com/",
+    "sourceUrl": "https://www.ignitionapp.com/",
+    "officialTitle": "Ignition | Automate Agreements, Billing &amp; Payments",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.ignitionapp.com/pricing"
+  },
+  {
+    "slug": "ilovepdf-sign",
+    "name": "iLovePDF Sign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.ilovepdf.com/sign-pdf",
+    "sourceUrl": "https://www.ilovepdf.com/sign-pdf",
+    "officialTitle": "Sign PDF online | Digital signature of documents.",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.ilovepdf.com/pricing"
+  },
+  {
+    "slug": "ironclad",
+    "name": "Ironclad",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://ironcladapp.com/",
+    "sourceUrl": "https://ironcladapp.com/",
+    "officialTitle": "Ironclad: AI Contract Lifecycle Management Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://ironcladapp.com/"
+  },
+  {
+    "slug": "signaturit-group",
+    "name": "Ivnosys",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://ivnosys.com/",
+    "sourceUrl": "https://www.ivnosys.com/",
+    "officialTitle": "IVNOSYS | Centralización de certificados y firma electrónica",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.ivnosys.com/"
+  },
+  {
+    "slug": "jotform-sign",
+    "name": "Jotform Sign",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.jotform.com/products/sign/",
+    "sourceUrl": "https://www.jotform.com/products/sign/",
+    "officialTitle": "Jotform Sign: Free Electronic Signature Software for 2026",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.jotform.com/pricing/"
+  },
+  {
+    "slug": "leegality",
+    "name": "Leegality",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.leegality.com/",
+    "sourceUrl": "https://www.leegality.com/",
+    "officialTitle": "Leegality - eSign, eStamp &amp; Document Infrastructure for Indian Businesses",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.leegality.com/"
+  },
+  {
+    "slug": "legalesign",
+    "name": "Legalesign",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://legalesign.com/",
+    "sourceUrl": "https://legalesign.com/",
+    "officialTitle": "AI-Ready eSignature Software &amp; API | Legalesign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://legalesign.com/pricing/"
+  },
+  {
+    "slug": "docu-sign-gen",
+    "name": "Legito",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.legito.com/",
+    "sourceUrl": "https://www.legito.com/",
+    "officialTitle": "No Code Automation Platform for Back Office | Legito",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.legito.com/pricing/"
+  },
+  {
+    "slug": "linksquares",
+    "name": "LinkSquares",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://linksquares.com/",
+    "sourceUrl": "https://linksquares.com/",
+    "officialTitle": "LinkSquares: AI Contract Management Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://linksquares.com/"
+  },
+  {
+    "slug": "lumin-pdf",
+    "name": "Lumin PDF",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.luminpdf.com/",
+    "sourceUrl": "https://www.luminpdf.com/",
+    "officialTitle": "Lumin | Intelligent Document Workflow Management",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.luminpdf.com/pricing"
+  },
+  {
+    "slug": "malbek",
+    "name": "Malbek",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.malbek.io/",
+    "sourceUrl": "https://www.malbek.io/",
+    "officialTitle": "Contract Lifecycle Management Software | Malbek CLM",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.malbek.io/"
+  },
+  {
+    "slug": "fad-sign",
+    "name": "Mifiel",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.mifiel.com/en",
+    "sourceUrl": "https://www.mifiel.com/en/",
+    "officialTitle": "Mifiel | Electronic Signature Platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.mifiel.com/en/pricing/"
+  },
+  {
+    "slug": "modusign",
+    "name": "Modusign",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://modusign.co.kr/",
+    "sourceUrl": "https://modusign.co.kr/",
+    "officialTitle": "모두싸인 | 전자서명·전자계약의 표준",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://modusign.co.kr/pricing"
+  },
+  {
+    "slug": "namirial",
+    "name": "Namirial eSignAnyWhere",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.esignanywhere.net/en/",
+    "sourceUrl": "https://www.esignanywhere.net/",
+    "officialTitle": "Digital Transaction Management - Fully digital with Namirial eSignAnyWhere",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.esignanywhere.net/"
+  },
+  {
+    "slug": "nitro-sign",
+    "name": "Nitro Sign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.gonitro.com/sign",
+    "sourceUrl": "https://www.gonitro.com/sign",
+    "officialTitle": "eSign Software &amp; Solutions | Secure &amp; Compliant Signing | Nitro Sign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.gonitro.com/pricing"
+  },
+  {
+    "slug": "nusii",
+    "name": "Nusii",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://nusii.com/",
+    "sourceUrl": "https://nusii.com/",
+    "officialTitle": "Proposal software for agencies | Nusii",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://nusii.com/pricing"
+  },
+  {
+    "slug": "odoo-sign",
+    "name": "Odoo Sign",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.odoo.com/app/sign",
+    "sourceUrl": "https://www.odoo.com/app/sign",
+    "officialTitle": "Odoo Sign - Free E-Signature App",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.odoo.com/pricing"
+  },
+  {
+    "slug": "onenotary",
+    "name": "OneNotary",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://onenotary.com/",
+    "sourceUrl": "https://onenotary.com/",
+    "officialTitle": "24/7 Online Notary | Remote Notarization | OneNotary",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://onenotary.com/"
+  },
+  {
+    "slug": "onespan-sign",
+    "name": "OneSpan Sign",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.onespan.com/digital-agreements/products/electronic-signature",
+    "sourceUrl": "https://www.onespan.com/products/esignature",
+    "officialTitle": "OneSpan Sign: eSignature platform for customer agreements",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.onespan.com/products/esignature/pricing"
+  },
+  {
+    "slug": "docuseal-pro",
+    "name": "OpenSign Labs Cloud",
+    "category": "Open source",
+    "websiteUrl": "https://app.opensignlabs.com/",
+    "sourceUrl": "https://app.opensignlabs.com/",
+    "officialTitle": "...Loading",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.opensignlabs.com/pricing",
+    "openSource": true
+  },
+  {
+    "slug": "pandadoc-api",
+    "name": "PandaDoc API",
+    "category": "Embedded API",
+    "websiteUrl": "https://developers.pandadoc.com/",
+    "sourceUrl": "https://developers.pandadoc.com/",
+    "officialTitle": "PandaDoc for Developers — API Reference, SDK, and Documentation",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.pandadoc.com/pricing/"
+  },
+  {
+    "slug": "pandadoc-forms",
+    "name": "Paperform",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://paperform.com/",
+    "sourceUrl": "https://paperform.co/",
+    "officialTitle": "Free Online Form Builder &amp; Form Creator for SMBs in 2026 | Paperform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://paperform.co/pricing/"
+  },
+  {
+    "slug": "pdf-architect",
+    "name": "PDF Architect",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.pdfarchitect.org/",
+    "sourceUrl": "https://www.pdfarchitect.org/",
+    "officialTitle": "PDF Architect - pdfforge-pdfarchitect-org",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.pdfarchitect.org/"
+  },
+  {
+    "slug": "pdfiller",
+    "name": "pdfFiller",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.pdffiller.com/",
+    "sourceUrl": "https://www.pdffiller.com/",
+    "officialTitle": "pdfFiller: All-in-One PDF Editing &amp; Document Management Solution",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.pdffiller.com/en/services/pricing.htm"
+  },
+  {
+    "slug": "sign-pdf-net",
+    "name": "PDFgear",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.pdfgear.com/",
+    "sourceUrl": "https://www.pdfgear.com/",
+    "officialTitle": "PDFgear - Free PDF Editor Software & Online tools",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.pdfgear.com/"
+  },
+  {
+    "slug": "penneo",
+    "name": "Penneo Sign",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://penneo.com/",
+    "sourceUrl": "https://penneo.com/",
+    "officialTitle": "Penneo: Secure digital signing solution",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://penneo.com/pricing/"
+  },
+  {
+    "slug": "plutio",
+    "name": "Plutio",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://www.plutio.com/",
+    "sourceUrl": "https://plutio.com/",
+    "officialTitle": "Plutio - One app to run, grow, and automate your business",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://plutio.com/pricing"
+  },
+  {
+    "slug": "notarize",
+    "name": "Proof (Notarize)",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.proof.com/",
+    "sourceUrl": "https://www.proof.com/",
+    "officialTitle": "Proof | Identity-centric security platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.proof.com/pricing"
+  },
+  {
+    "slug": "proposable",
+    "name": "Proposable",
+    "category": "Proposals & quotes",
+    "websiteUrl": "https://proposable.com/",
+    "sourceUrl": "https://proposable.com/",
+    "officialTitle": "Proposal Software for Business | Proposable",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://proposable.com/pricing/"
+  },
+  {
+    "slug": "revv",
+    "name": "Revv",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.revv.so/",
+    "sourceUrl": "https://www.revv.so/",
+    "officialTitle": "Revv | Your intelligent business partner to manage paperwork",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.revv.so/"
+  },
+  {
+    "slug": "rpost-rsign",
+    "name": "RSign",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://rsign.com/glossary/sign-documents-online",
+    "sourceUrl": "https://rpost.com/rsign",
+    "officialTitle": "Sign Documents Online Free - RSign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://rpost.com/"
+  },
+  {
+    "slug": "scrive",
+    "name": "Scrive",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.scrive.com/",
+    "sourceUrl": "https://www.scrive.com/",
+    "officialTitle": "Electronic signature &amp; ID verification built for EU compliance",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.scrive.com/pricing/"
+  },
+  {
+    "slug": "secured-signing",
+    "name": "Secured Signing",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.securedsigning.com/",
+    "sourceUrl": "https://www.securedsigning.com/",
+    "officialTitle": "Secured Signing | Digital Signatures and Online Notarizations",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.securedsigning.com/pricing/"
+  },
+  {
+    "slug": "sejda-sign",
+    "name": "Sejda Sign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.sejda.com/sign-pdf",
+    "sourceUrl": "https://www.sejda.com/sign-pdf",
+    "officialTitle": "Easy Fill &amp; Sign PDF Online",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.sejda.com/pricing"
+  },
+  {
+    "slug": "sertifi",
+    "name": "Sertifi",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://corp.sertifi.com/",
+    "sourceUrl": "https://www.sertifi.com/",
+    "officialTitle": "Sertifi by Flywire | Hotel Payment Processing | Hotel Contracts | Hotel Credit Card Authorization Forms",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.sertifi.com/"
+  },
+  {
+    "slug": "signable",
+    "name": "Signable",
+    "category": "Pay-per-envelope",
+    "websiteUrl": "https://www.signable.com:443/",
+    "sourceUrl": "https://www.signable.co.uk/",
+    "officialTitle": "Signable | UK Based Electronic Signature Provider",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.signable.co.uk/pricing/"
+  },
+  {
+    "slug": "signdesk",
+    "name": "SignDesk",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://melento.ai:443/en-in/",
+    "sourceUrl": "https://signdesk.com/",
+    "officialTitle": "eSign, eStamp, Low-Code AI & CLM Software | Melento",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://signdesk.com/"
+  },
+  {
+    "slug": "pandadoc-waiver",
+    "name": "SignDocs",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.signdocs.com/",
+    "sourceUrl": "https://www.signdocs.com/",
+    "officialTitle": "SignDocs",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.signdocs.com/"
+  },
+  {
+    "slug": "docusign-identify",
+    "name": "Signer.Digital",
+    "category": "Embedded API",
+    "websiteUrl": "https://signer.digital/",
+    "sourceUrl": "https://signer.digital/",
+    "officialTitle": "Best Digital Signing Tool | Bulk Signer &amp; PDF Signing Solution | Digital Signature Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://signer.digital/"
+  },
+  {
+    "slug": "yudopaper",
+    "name": "SigniFlow",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.signiflow.com/",
+    "sourceUrl": "https://www.signiflow.com/",
+    "officialTitle": "SigniFlow Advanced eSignature Document Workflow - Total Confidence",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.signiflow.com/pricing/"
+  },
+  {
+    "slug": "signix",
+    "name": "SIGNiX",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://www.signix.com/",
+    "sourceUrl": "https://www.signix.com/",
+    "officialTitle": "Digital &amp; Electronic Signature Provider | Remote Online Notary Software Solution",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.signix.com/"
+  },
+  {
+    "slug": "signnow-api",
+    "name": "signNow API",
+    "category": "Embedded API",
+    "websiteUrl": "https://www.signnow.com/developers",
+    "sourceUrl": "https://www.signnow.com/developers",
+    "officialTitle": "SignNow eSignature API | Fast, Secure Integration",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.signnow.com/developers/pricing"
+  },
+  {
+    "slug": "signrequest",
+    "name": "SignRequest",
+    "category": "Team e-signature",
+    "websiteUrl": "https://signrequest.com/",
+    "sourceUrl": "https://signrequest.com/",
+    "officialTitle": "SignRequest",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://signrequest.com/pricing"
+  },
+  {
+    "slug": "skribble",
+    "name": "Skribble",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.skribble.com/de-de/",
+    "sourceUrl": "https://www.skribble.com/",
+    "officialTitle": "Digitale Signatur Software Anbieter: sicher online signieren",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.skribble.com/en/pricing/"
+  },
+  {
+    "slug": "smallpdf-sign",
+    "name": "Smallpdf eSign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://smallpdf.com/sign-pdf",
+    "sourceUrl": "https://smallpdf.com/sign-pdf",
+    "officialTitle": "Free PDF Signer: Fill &amp; Sign PDF Documents Online",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://smallpdf.com/pricing"
+  },
+  {
+    "slug": "sodapdf",
+    "name": "Soda PDF",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://www.sodapdf.com/",
+    "sourceUrl": "https://www.sodapdf.com/",
+    "officialTitle": "Soda PDF - Software with Desktop and Online solutions for your PDF Files.",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.sodapdf.com/pricing/"
+  },
+  {
+    "slug": "spotdraft",
+    "name": "SpotDraft",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.spotdraft.com/",
+    "sourceUrl": "https://www.spotdraft.com/",
+    "officialTitle": "SpotDraft | AI Contract Lifecycle Management Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.spotdraft.com/pricing"
+  },
+  {
+    "slug": "stavvy",
+    "name": "Stavvy",
+    "category": "Enterprise e-signature",
+    "websiteUrl": "https://stavvy.com/",
+    "sourceUrl": "https://www.stavvy.com/",
+    "officialTitle": "Stavvy - Digital Real Estate Transaction Platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.stavvy.com/"
+  },
+  {
+    "slug": "summize",
+    "name": "Summize",
+    "category": "Contract & CLM",
+    "websiteUrl": "https://www.summize.com/",
+    "sourceUrl": "https://www.summize.com/",
+    "officialTitle": "Contract Lifecycle Management Software | Summize",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.summize.com/"
+  },
+  {
+    "slug": "swisscom-sign",
+    "name": "Swisscom Trust Services",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://trustservices.swisscom.com/de/home",
+    "sourceUrl": "https://trustservices.swisscom.com/",
+    "officialTitle": "Swisscom Trust Services | Zertifizierter Vertrauensdienst in Europa",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://trustservices.swisscom.com/"
+  },
+  {
+    "slug": "fides",
+    "name": "Verified.eu",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.verified.io/",
+    "sourceUrl": "https://www.verified.eu/",
+    "officialTitle": "Verified: AML/KYC, eSign and eID for Nordic businesses",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.verified.eu/"
+  },
+  {
+    "slug": "viafirma",
+    "name": "Viafirma",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://www.viafirma.com/en/",
+    "sourceUrl": "https://www.viafirma.com/en/",
+    "officialTitle": "Electronic and digital signature of documents - Viafirma",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.viafirma.com/en/pricing/"
+  },
+  {
+    "slug": "waiverelectronic",
+    "name": "WaiverElectronic",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.waiverelectronic.com/",
+    "sourceUrl": "https://www.waiverelectronic.com/",
+    "officialTitle": "WaiverElectronic: Online Waiver Software &amp; Waiver App",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.waiverelectronic.com/pricing"
+  },
+  {
+    "slug": "waiverforever",
+    "name": "WaiverForever",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.waiverforever.com/",
+    "sourceUrl": "https://www.waiverforever.com/",
+    "officialTitle": "Online Release of Liability Forms &amp; Waiver Solution",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.waiverforever.com/pricing"
+  },
+  {
+    "slug": "waiversign",
+    "name": "WaiverSign",
+    "category": "Forms & waivers",
+    "websiteUrl": "https://www.waiversign.com/",
+    "sourceUrl": "https://www.waiversign.com/",
+    "officialTitle": "WaiverSign",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.waiversign.com/pricing/"
+  },
+  {
+    "slug": "pdfelement-sign",
+    "name": "Wondershare PDFelement",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://pdf.wondershare.com/",
+    "sourceUrl": "https://pdf.wondershare.com/",
+    "officialTitle": "Easy PDF Solution to Create, Convert, Edit PDF -Wondershare PDFelement",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://pdf.wondershare.com/store/"
+  },
+  {
+    "slug": "yousign",
+    "name": "Yousign",
+    "category": "EU & compliant e-sign",
+    "websiteUrl": "https://youtrust.com/",
+    "sourceUrl": "https://yousign.com/",
+    "officialTitle": "Youtrust (Yousign) • eSignature &amp; Identity Verification",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://yousign.com/pricing"
+  },
+  {
+    "slug": "yousign-api",
+    "name": "Yousign API",
+    "category": "Embedded API",
+    "websiteUrl": "https://youtrust.com/api",
+    "sourceUrl": "https://yousign.com/api",
+    "officialTitle": "Electronic Signature API: Integration in 7 Days | Youtrust",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://yousign.com/pricing"
+  },
+  {
+    "slug": "zapsign",
+    "name": "ZapSign",
+    "category": "SMB e-signature",
+    "websiteUrl": "https://zapsign.com.br/",
+    "sourceUrl": "https://zapsign.com.br/",
+    "officialTitle": "ZapSign | A assinatura digital mais fácil de usar",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://zapsign.com.br/planos/"
+  },
+  {
+    "slug": "zoho-sign-api",
+    "name": "Zoho Sign API",
+    "category": "Embedded API",
+    "websiteUrl": "https://www.zoho.com/sign/api/",
+    "sourceUrl": "https://www.zoho.com/sign/api/",
+    "officialTitle": "Zoho Sign | API Reference",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.zoho.com/sign/pricing.html"
+  }
+]

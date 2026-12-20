@@ -1,0 +1,1050 @@
+[
+  {
+    "slug": "docusign",
+    "name": "Docusign",
+    "sourceUrl": "https://www.docusign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "dropbox-sign",
+    "name": "Dropbox Sign",
+    "sourceUrl": "https://sign.dropbox.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signwell",
+    "name": "SignWell",
+    "sourceUrl": "https://www.signwell.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "boldsign",
+    "name": "BoldSign",
+    "sourceUrl": "https://boldsign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signnow",
+    "name": "signNow",
+    "sourceUrl": "https://www.signnow.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "zoho-sign",
+    "name": "Zoho Sign",
+    "sourceUrl": "https://www.zoho.com/sign/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signrequest",
+    "name": "SignRequest",
+    "sourceUrl": "https://signrequest.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signeasy",
+    "name": "Signeasy",
+    "sourceUrl": "https://signeasy.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signaturely",
+    "name": "Signaturely",
+    "sourceUrl": "https://signaturely.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "foxit-esign",
+    "name": "Foxit eSign",
+    "sourceUrl": "https://www.foxit.com/esign-pdf/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "nitro-sign",
+    "name": "Nitro Sign",
+    "sourceUrl": "https://www.gonitro.com/sign",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "xodo-sign",
+    "name": "Xodo Sign",
+    "sourceUrl": "https://eversign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "documenso",
+    "name": "Documenso",
+    "sourceUrl": "https://documenso.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "docuseal",
+    "name": "DocuSeal",
+    "sourceUrl": "https://www.docuseal.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "opensign",
+    "name": "OpenSign",
+    "sourceUrl": "https://www.opensignlabs.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "libresign",
+    "name": "LibreSign",
+    "sourceUrl": "https://libresign.coop/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "firma",
+    "name": "Firma",
+    "sourceUrl": "https://firma.dev/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "esignatures",
+    "name": "eSignatures.com",
+    "sourceUrl": "https://esignatures.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "yousign",
+    "name": "Yousign",
+    "sourceUrl": "https://youtrust.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "skribble",
+    "name": "Skribble",
+    "sourceUrl": "https://www.skribble.com/de-de/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "getaccept",
+    "name": "GetAccept",
+    "sourceUrl": "https://www.getaccept.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "proposify",
+    "name": "Proposify",
+    "sourceUrl": "https://www.proposify.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "better-proposals",
+    "name": "Better Proposals",
+    "sourceUrl": "https://betterproposals.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "qwilr",
+    "name": "Qwilr",
+    "sourceUrl": "https://qwilr.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signable",
+    "name": "Signable",
+    "sourceUrl": "https://www.signable.com:443/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "dottedsign",
+    "name": "DottedSign",
+    "sourceUrl": "https://www.dottedsign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "jotform-sign",
+    "name": "Jotform Sign",
+    "sourceUrl": "https://www.jotform.com/products/sign/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "ironclad",
+    "name": "Ironclad",
+    "sourceUrl": "https://ironcladapp.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "concord",
+    "name": "Concord",
+    "sourceUrl": "https://concord.app/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "spotdraft",
+    "name": "SpotDraft",
+    "sourceUrl": "https://www.spotdraft.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "linksquares",
+    "name": "LinkSquares",
+    "sourceUrl": "https://linksquares.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "agiloft",
+    "name": "Agiloft",
+    "sourceUrl": "https://www.agiloft.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "icertis",
+    "name": "Icertis",
+    "sourceUrl": "https://www.icertis.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "onespan-sign",
+    "name": "OneSpan Sign",
+    "sourceUrl": "https://www.onespan.com/digital-agreements/products/electronic-signature",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "sertifi",
+    "name": "Sertifi",
+    "sourceUrl": "https://corp.sertifi.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signix",
+    "name": "SIGNiX",
+    "sourceUrl": "https://www.signix.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "globalsign",
+    "name": "GlobalSign DSS",
+    "sourceUrl": "https://www.globalsign.com/en/document-signing",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "digicert-sign",
+    "name": "DigiCert Document Trust",
+    "sourceUrl": "https://www.digicert.com/document-trust-manager",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "namirial",
+    "name": "Namirial eSignAnyWhere",
+    "sourceUrl": "https://www.esignanywhere.net/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "dtrust-sign",
+    "name": "D-Trust sign-me",
+    "sourceUrl": "https://cloud.sign-me.de/signature/start?ct=f647e94767ba1a&sts2=f33f0d58011864aa17af058938c0f45294f47a1733d21df9e3387f",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "swisscom-sign",
+    "name": "Swisscom Trust Services",
+    "sourceUrl": "https://trustservices.swisscom.com/de/home",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "penneo",
+    "name": "Penneo Sign",
+    "sourceUrl": "https://penneo.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "scrive",
+    "name": "Scrive",
+    "sourceUrl": "https://www.scrive.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "visma-addo",
+    "name": "Addo Sign",
+    "sourceUrl": "https://www.addosign.com/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "dokobit",
+    "name": "Dokobit",
+    "sourceUrl": "https://www.dokobit.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "viafirma",
+    "name": "Viafirma",
+    "sourceUrl": "https://www.viafirma.com/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "autenti",
+    "name": "Autenti",
+    "sourceUrl": "https://autenti.com/en/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "fides",
+    "name": "Verified.eu",
+    "sourceUrl": "https://www.verified.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "getsign",
+    "name": "GetSign",
+    "sourceUrl": "https://getsign.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signwell-api",
+    "name": "SignWell API",
+    "sourceUrl": "https://www.signwell.com/api/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "boldsign-api",
+    "name": "BoldSign API",
+    "sourceUrl": "https://boldsign.com/esignature-api/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "dropbox-sign-api",
+    "name": "Dropbox Sign API",
+    "sourceUrl": "https://sign.dropbox.com/products/dropbox-sign-api",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "docusign-api",
+    "name": "Docusign eSignature API",
+    "sourceUrl": "https://developers.docusign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signnow-api",
+    "name": "signNow API",
+    "sourceUrl": "https://www.signnow.com/developers",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "docuseal-api",
+    "name": "DocuSeal API",
+    "sourceUrl": "https://www.docuseal.com/docs/api",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "documenso-api",
+    "name": "Documenso API",
+    "sourceUrl": "https://docs.documenso.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "zoho-sign-api",
+    "name": "Zoho Sign API",
+    "sourceUrl": "https://www.zoho.com/sign/api/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "pandadoc-api",
+    "name": "PandaDoc API",
+    "sourceUrl": "https://developers.pandadoc.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "yousign-api",
+    "name": "Yousign API",
+    "sourceUrl": "https://youtrust.com/api",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "yudopaper",
+    "name": "SigniFlow",
+    "sourceUrl": "https://www.signiflow.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "rpost-rsign",
+    "name": "RSign",
+    "sourceUrl": "https://rsign.com/glossary/sign-documents-online",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "secured-signing",
+    "name": "Secured Signing",
+    "sourceUrl": "https://www.securedsigning.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "legalesign",
+    "name": "Legalesign",
+    "sourceUrl": "https://legalesign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "annature",
+    "name": "Annature",
+    "sourceUrl": "https://www.annature.com.au/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "fusesign",
+    "name": "FuseSign",
+    "sourceUrl": "https://www.fusesign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "leegality",
+    "name": "Leegality",
+    "sourceUrl": "https://www.leegality.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "digio",
+    "name": "Digio",
+    "sourceUrl": "https://www.digio.in/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "signdesk",
+    "name": "SignDesk",
+    "sourceUrl": "https://melento.ai:443/en-in/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "emudhra",
+    "name": "eMudhra emSigner",
+    "sourceUrl": "https://emudhra.com/en-us/emsigner/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "zapsign",
+    "name": "ZapSign",
+    "sourceUrl": "https://zapsign.com.br/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "autentique",
+    "name": "Autentique",
+    "sourceUrl": "https://www.autentique.com.br/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "d4sign",
+    "name": "D4Sign",
+    "sourceUrl": "https://d4sign.com.br/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "fad-sign",
+    "name": "Mifiel",
+    "sourceUrl": "https://www.mifiel.com/en",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "cloudsign",
+    "name": "CloudSign",
+    "sourceUrl": "https://www.cloudsign.jp/",
+    "hasLogo": false,
+    "previewSource": "live-screenshot",
+    "logoSource": "none"
+  },
+  {
+    "slug": "gmosign",
+    "name": "GMO Sign",
+    "sourceUrl": "https://www.gmosign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "modusign",
+    "name": "Modusign",
+    "sourceUrl": "https://modusign.co.kr/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "glosign",
+    "name": "Glosign",
+    "sourceUrl": "https://glosign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "docu-sign-clm",
+    "name": "Docusign CLM",
+    "sourceUrl": "https://www.docusign.com/products/clm",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "proposaland",
+    "name": "Ignition",
+    "sourceUrl": "https://www.ignitionapp.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "bonsai-sign",
+    "name": "Bonsai",
+    "sourceUrl": "https://www.hellobonsai.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "honeybook",
+    "name": "HoneyBook",
+    "sourceUrl": "https://www.honeybook.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "dubsado",
+    "name": "Dubsado",
+    "sourceUrl": "https://www.dubsado.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "plutio",
+    "name": "Plutio",
+    "sourceUrl": "https://www.plutio.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "nusii",
+    "name": "Nusii",
+    "sourceUrl": "https://nusii.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "bidsketch",
+    "name": "Bidsketch",
+    "sourceUrl": "https://www.bidsketch.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "proposable",
+    "name": "Proposable",
+    "sourceUrl": "https://proposable.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "rfpio-sign",
+    "name": "ClientPoint",
+    "sourceUrl": "https://www.clientpoint.net/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "revv",
+    "name": "Revv",
+    "sourceUrl": "https://www.revv.so/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "contractworks",
+    "name": "ContractWorks",
+    "sourceUrl": "https://www.contractworks.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "cobblestone",
+    "name": "CobbleStone Contract Insight",
+    "sourceUrl": "https://www.cobblestonesoftware.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "summize",
+    "name": "Summize",
+    "sourceUrl": "https://www.summize.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "malbek",
+    "name": "Malbek",
+    "sourceUrl": "https://www.malbek.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "pandadoc-cpq",
+    "name": "DealHub",
+    "sourceUrl": "https://dealhub.io/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "smartwaiver",
+    "name": "Smartwaiver",
+    "sourceUrl": "https://www.smartwaiver.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "waiverforever",
+    "name": "WaiverForever",
+    "sourceUrl": "https://www.waiverforever.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "waiverelectronic",
+    "name": "WaiverElectronic",
+    "sourceUrl": "https://www.waiverelectronic.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "waiversign",
+    "name": "WaiverSign",
+    "sourceUrl": "https://www.waiversign.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "pandadoc-forms",
+    "name": "Paperform",
+    "sourceUrl": "https://paperform.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "fillout-sign",
+    "name": "Fillout",
+    "sourceUrl": "https://www.fillout.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "formstack-sign",
+    "name": "Formstack Sign",
+    "sourceUrl": "https://www.formstack.com/products/sign",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "cognitoforms",
+    "name": "Cognito Forms",
+    "sourceUrl": "https://www.cognitoforms.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "tally-sign",
+    "name": "DocuPipe Sign",
+    "sourceUrl": "https://www.docupipe.ai/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "pdfiller",
+    "name": "pdfFiller",
+    "sourceUrl": "https://www.pdffiller.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "smallpdf-sign",
+    "name": "Smallpdf eSign",
+    "sourceUrl": "https://smallpdf.com/sign-pdf",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "ilovepdf-sign",
+    "name": "iLovePDF Sign",
+    "sourceUrl": "https://www.ilovepdf.com/sign-pdf",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "sejda-sign",
+    "name": "Sejda Sign",
+    "sourceUrl": "https://www.sejda.com/sign-pdf",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "pdfelement-sign",
+    "name": "Wondershare PDFelement",
+    "sourceUrl": "https://pdf.wondershare.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "pdf-architect",
+    "name": "PDF Architect",
+    "sourceUrl": "https://www.pdfarchitect.org/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "sodapdf",
+    "name": "Soda PDF",
+    "sourceUrl": "https://www.sodapdf.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "dochub",
+    "name": "DocHub",
+    "sourceUrl": "https://www.dochub.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "lumin-pdf",
+    "name": "Lumin PDF",
+    "sourceUrl": "https://www.luminpdf.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "sign-pdf-net",
+    "name": "PDFgear",
+    "sourceUrl": "https://www.pdfgear.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "blueink",
+    "name": "Blueink",
+    "sourceUrl": "https://www.blueink.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "esignlive",
+    "name": "eSignGenie",
+    "sourceUrl": "https://www.foxit.com/esign-pdf/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "rightsignature",
+    "name": "Citrix RightSignature",
+    "sourceUrl": "https://www.rightsignature.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "signaturit-group",
+    "name": "Ivnosys",
+    "sourceUrl": "https://ivnosys.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "edicom",
+    "name": "EDICOM SignADoc",
+    "sourceUrl": "https://edicomgroup.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "notarize",
+    "name": "Proof (Notarize)",
+    "sourceUrl": "https://www.proof.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "onenotary",
+    "name": "OneNotary",
+    "sourceUrl": "https://onenotary.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "blue-notary",
+    "name": "BlueNotary",
+    "sourceUrl": "https://bluenotary.us/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "stavvy",
+    "name": "Stavvy",
+    "sourceUrl": "https://stavvy.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "docusign-rooms",
+    "name": "Authentisign",
+    "sourceUrl": "https://www.lwolf.com/operate/esignature",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "formswift",
+    "name": "FormSwift",
+    "sourceUrl": "https://formswift.com/lp/goodbye",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "stirling-pdf",
+    "name": "Stirling-PDF",
+    "sourceUrl": "https://www.stirling.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "nextcloud-sign",
+    "name": "Nextcloud Sign",
+    "sourceUrl": "https://nextcloud.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "odoo-sign",
+    "name": "Odoo Sign",
+    "sourceUrl": "https://www.odoo.com/app/sign",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "pandadoc-waiver",
+    "name": "SignDocs",
+    "sourceUrl": "https://www.signdocs.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "docu-sign-gen",
+    "name": "Legito",
+    "sourceUrl": "https://www.legito.com/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "google-favicon"
+  },
+  {
+    "slug": "signaturely-api",
+    "name": "Foxit eSign API",
+    "sourceUrl": "https://www.foxit.com/api/esign-api/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "docusign-identify",
+    "name": "Signer.Digital",
+    "sourceUrl": "https://signer.digital/",
+    "hasLogo": true,
+    "previewSource": "live-screenshot",
+    "logoSource": "site-icon"
+  },
+  {
+    "slug": "docuseal-pro",
+    "name": "OpenSign Labs Cloud",
+    "sourceUrl": "https://app.opensignlabs.com/",
+    "hasLogo": false,
+    "previewSource": "live-screenshot",
+    "logoSource": "none"
+  }
+]

@@ -1,0 +1,556 @@
+{
+  "slug": "esignature-pricing-models-2026",
+  "title": "E-Signature Pricing Models in 2026: Per-Seat, Flat-Team, Usage, and Self-Hosted Costs",
+  "summary": "A practical buyer guide comparing six verified 2026 e-signature pricing structures across 17 vendors, complete with team-size cost tables, a 12-person budgeting case study, hidden-fee audit checks, and explicit quote-required gaps.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 10,
+  "intro": [
+    "Buying electronic signature software is rarely a straightforward price-per-user decision. Two vendors advertising similar monthly rates can generate annual invoices that differ by more than 4x once seat minimums, envelope caps, extra-sender charges, and billing cadence are factored in. Across the 17 vendors verified on December 20, 2026, list prices range from $0 self-hosted licenses and $0.20 per-document API calls to $75 per user per month for sales-proposal suites.",
+    "This guide breaks down the six pricing structures currently used in the e-signature market, maps representative vendors to exact live-verified rates, compares annual spend from 1 to 25 users, and walks through a complete 12-person B2B services firm budgeting exercise. Where vendors do not publish envelope overage rates, pooling terms, API tiers, or enterprise discounts on their public pricing pages, those items are explicitly flagged as quote-required rather than estimated.",
+    "Disclaimer: All USD figures in this guide are internal software budgeting estimates based on public pricing snapshots verified on 2026-12-20. Estimates exclude applicable sales tax or VAT, SMS authentication fees, notarization charges, custom integrations, and negotiated add-ons; written vendor quotes govern final pricing. Nothing in this guide constitutes legal advice or ESIGN, UETA, or eIDAS compliance certification."
+  ],
+  "sections": [
+    {
+      "heading": "The Six Pricing Structures Used by E-Signature Vendors in 2026",
+      "paragraphs": [
+        "Before shortlisting specific brands, procurement teams should classify how each vendor meters value. Vendor list pages fall into six distinct commercial models: capped per-user seats, unlimited per-user seats, base-team plus extra-sender bundles (alongside flat unlimited-user plans), prepaid or event-based usage pricing, high-volume waiver tiers, and adjacent suites or self-hosted licenses. Comparing a capped seat license directly against an unlimited flat-rate plan without normalizing seats and sending volume leads to misleading shortlist rankings.",
+        "Every model shifts budget risk differently between buyer and seller. Per-seat licenses stabilize predictable revenue for vendors when headcount grows, even if half of the licensed staff send only one agreement per quarter. Prepaid credits and API charges keep software spend tied directly to transaction volume, which rewards lean or seasonal teams while introducing variable quarterly forecasts when deal flow surges. Self-hosted software moves fees out of vendor SaaS invoices and into internal cloud hosting, maintenance, and legal review budgets."
+      ],
+      "bullets": [
+        "Capped per-user plans: Docusign Personal ($11/mo, 5 env/mo), Standard ($30/user/mo, 100 env/user/yr), and Business Pro ($45/user/mo, 100 env/user/yr); Blueink Standard ($15/user/mo, 120 env/user/yr); Zoho Sign Standard ($10/user/mo, 25 env/user/mo or 300/yr); BoldSign Growth ($5/user/mo, 50 env/user/mo); Signeasy Personal ($7/mo, 5 env/mo); Signaturely Personal ($20/mo annual or $25 monthly, 5 req/mo).",
+        "Unlimited-document per-user plans: Dropbox Sign Standard ($25/user/mo, minimum 2 seats or $600/yr floor, unlimited signature requests), BoldSign Business ($15/user/mo, unlimited envelopes), Signeasy Business ($14/user/mo, unlimited envelopes), and Signaturely Business ($40/user/mo annual or $50 monthly, unlimited).",
+        "Pooled team bundles and flat unlimited-user tiers: SignWell Business ($30/mo for 3 senders, +$12/mo per extra sender, unlimited documents), SignWell Light ($10/mo for 1 sender, +$10/mo per extra sender; confirm exact document rules on quote), Documenso Teams ($40/mo for 5 users, +$8/mo per extra user), BoldSign Premium ($99/mo flat for unlimited users), and Documenso Platform ($250/mo flat, unlimited).",
+        "Usage and invite-based pricing: eSignatures.com non-expiring prepaid credits from $0.49 per document ($50 to $100 deposits) down to $0.20 per document ($100,000 deposit) with unlimited users, DocuSeal API at $0.20 per document, and signNow Site License at $1.50 per invite.",
+        "Monthly document-volume waiver tiers: Smartwaiver bundles fixed monthly quotas aimed at high-throughput waivers rather than negotiated contracts—Basic $22/mo (100/mo), Starter $60/mo (300/mo), Business $160/mo (1,000/mo), and Premium $205/mo (2,500/mo).",
+        "Sales-proposal suites and self-hosted open-source options: Proposify Build ($39/user/mo annual, $49 monthly) and Qwilr ($35 Starter, $55 Business, $75 Enterprise per user/mo annual) bundle interactive proposal design with e-signing, while Documenso, DocuSeal, and OpenSign (AGPL) offer $0 self-hosted software licenses."
+      ]
+    },
+    {
+      "heading": "Per-User Seat Subscriptions: Capped vs Unlimited and Hidden Seat Floors",
+      "paragraphs": [
+        "Per-seat licensing remains the most familiar structure for corporate finance teams because annual spend scales linearly with active user count. However, the public sticker rate rarely tells the full story. Two constraints routinely alter the effective entry cost: mandatory minimum seat floors and unquoted per-user envelope caps. For instance, Dropbox Sign Standard publishes $25 per user per month, yet enforces a 2-seat minimum ($600 per year floor). A solo consultant evaluating that tier pays double the headline monthly price simply to clear the minimum threshold.",
+        "Billing frequency introduces a second spread. Signaturely explicitly separates annual and monthly rates: Personal costs $20/mo billed annually ($240/yr) versus $25/mo month-to-month ($300/yr), and Business runs $40/user/mo annual ($480/yr) versus $50/user/mo monthly ($600/yr)—a 25% surcharge for monthly flexibility. Proposify Build shows a similar pattern at $39/user/mo annual ($468/yr) versus $49 monthly ($588/yr), roughly 25.6% higher without an annual commitment. DocuSeal Cloud Pro charges $20/user/mo monthly ($240/yr equivalent) or $200/yr billed annually, effectively giving two months free for upfront commitment.",
+        "Buyers should also examine plans whose public pricing pages display seat rates without listing a specific envelope limit in our verified snapshot, including signNow Business ($8/user/mo), signNow Business Premium ($15/user/mo), signNow Enterprise ($30/user/mo), Zoho Sign Pro ($16/user/mo), Zoho Sign Enterprise ($22/user/mo), Xodo Sign Essentials ($10/user/mo) and Pro ($16/user/mo), and Blueink Business Pro ($30/user/mo). Treat any undocumented allowance, pooling rule, or overage rate as quote-required before signing an order form."
+      ],
+      "bullets": [
+        "Verify whether envelope caps apply per individual seat or are pooled across the entire organization; unconfirmed pooling rules can force unnecessary seat upgrades for one heavy operations sender.",
+        "Compare free entry tiers carefully before piloting: SignWell Free (1 sender, 3 docs/mo), Zoho Sign Free (5 env/mo), and BoldSign Free (25 env/mo) allow realistic functional testing without entering payment details.",
+        "Ask specifically for written renewal caps on multi-year per-seat orders so discounted first-year rates do not jump sharply at month 13.",
+        "Separate true senders from view-only approvers or recipients; purchasing full sender licenses for executives who only approve or countersign inflates total cost unnecessarily."
+      ]
+    },
+    {
+      "heading": "Team Bundles and Flat-Rate Unlimited Plans: Where Crossover Happens",
+      "paragraphs": [
+        "Once a company crosses five to seven internal senders, flat-rate unlimited-user plans and base-team bundles dramatically reshape the cost curve. BoldSign illustrates the cleanest published crossover math in the 2026 market. BoldSign Business charges $15 per user per month with unlimited envelopes: 6 users cost $90/mo ($1,080/yr), and 7 users cost $105/mo ($1,260/yr). BoldSign Premium costs a flat $99/mo ($1,188/yr) for unlimited users. Starting at the 7th seat, Premium immediately saves $6/mo ($72/yr) and turns every additional employee seat after that into $0 incremental license cost.",
+        "Pooled base-team pricing offers a middle step for mid-sized departments. SignWell Business sets a $30/mo base that includes 3 senders and unlimited documents, then adds $12/mo for each extra sender. At 5 senders, that equals $54/mo ($648/yr); at 10 senders, $114/mo ($1,368/yr); at 20 senders, $234/mo ($2,808/yr). Documenso Teams starts at $40/mo ($480/yr) for 5 users and charges $8/mo per additional user, yielding $80/mo ($960/yr) at 10 users and $160/mo ($1,920/yr) at 20 users—though buyers must confirm any included usage ceilings or platform add-ons in writing.",
+        "At higher scale or embedded product workflows, Documenso Platform lists a flat $250/mo ($3,000/yr) unlimited tier. Compared with 20 seats on Docusign Standard ($7,200/yr) or Dropbox Sign Standard ($6,000/yr), flat-rate team and platform tiers remove both per-employee license friction and the administrative overhead of reclaiming unused seats whenever staff change roles."
+      ],
+      "bullets": [
+        "Exact BoldSign crossover: 6 users = $90/mo on Business vs $99/mo on Premium; 7 users = $105/mo on Business vs $99/mo on Premium ($72/yr saved immediately).",
+        "At 20 active users, BoldSign Premium ($1,188/yr) is $2,412/yr cheaper than BoldSign Business ($3,600/yr) and $6,012/yr cheaper than Docusign Standard ($7,200/yr) before add-ons or overages.",
+        "At 25 users, Documenso Teams ($2,400/yr) stays $600/yr below Documenso Platform ($3,000/yr); at 33 users ($40 + 28 × $8 = $264/mo = $3,168/yr), Platform becomes cheaper strictly on seat math, assuming required capabilities match.",
+        "Centralizing ad-hoc sending through a small operations desk often unlocks lower bundle spend without slowing business teams, provided approval workflows remain fast."
+      ]
+    },
+    {
+      "heading": "Usage-Based, Prepaid Credit, and Volume-Tier Waiver Models",
+      "paragraphs": [
+        "If an organization has dozens of occasional senders—such as branch managers, recruiters, or property coordinators—seat subscriptions waste budget on idle accounts. Usage-based pricing reverses that dynamic by removing seat barriers and billing solely for completed or dispatched transactions. eSignatures.com offers a nine-step prepaid credit ladder with unlimited users and credits that never expire, dropping from $0.49 per document ($50 to $100 deposit) to $0.47 ($500), $0.45 ($1,000), $0.43 ($2,000), $0.41 ($5,000), $0.33 ($10,000), $0.28 ($20,000), $0.25 ($50,000), and $0.20 ($100,000).",
+        "Developers embedding signing directly inside custom applications see two additional unit-based benchmarks: DocuSeal API publishes $0.20 per document, while signNow Site License publishes $1.50 per invite. Buyers comparing invite pricing against document or envelope pricing must verify what triggers a billable event—for example, whether a three-signer contract counts as one document, one envelope, or three invites. That definition difference alone can triple variable spend; confirm it in writing before budgeting.",
+        "Smartwaiver illustrates a specialized volume-tier approach built for high-volume liability waivers and intake forms rather than multi-party contract redlines. Dividing monthly price by monthly cap produces $0.22 per waiver on Basic ($22/mo for 100), $0.20 on Starter ($60/mo for 300), $0.16 on Business ($160/mo for 1,000), and $0.082 on Premium ($205/mo for 2,500) at full utilization. Those unit rates look remarkably low, yet unused monthly waivers expire unless otherwise stated in vendor terms, and workflow fit must come before unit price."
+      ],
+      "bullets": [
+        "Non-expiring prepaid credits (eSignatures.com) protect seasonal businesses from end-of-year allowance loss, though larger discounts require tying up upfront working capital ($5,000 to $100,000).",
+        "API unit pricing ($0.20/doc on DocuSeal) covers transaction software metering only; internal engineering, maintenance, hosting, and monitoring costs sit in the IT budget.",
+        "Invite-based billing (signNow Site License $1.50/invite) becomes expensive rapidly if every co-signer, witness, or reminder triggers a separate billable invite—request written event definitions.",
+        "Never substitute a waiver-focused tier for negotiated commercial contracts simply to chase lower per-document unit economics."
+      ]
+    },
+    {
+      "heading": "Proposal Suites and Self-Hosted Open-Source Licenses: True Total Cost",
+      "paragraphs": [
+        "Two edge categories distort naive price comparisons unless isolated properly. The first category consists of revenue-proposal platforms with built-in signing: Proposify Build ($39/user/mo annual, $49 monthly) and Qwilr (Starter $35, Business $55, Enterprise $75 per user/mo annual). Sales teams pay a premium above standalone e-signature tools such as Signeasy Business ($14/user/mo) or BoldSign Business ($15/user/mo) because those tools also deliver interactive web proposals, pricing tables, and deal presentation tracking. If the rest of the company—HR, finance, procurement, and legal—only needs PDF signing, putting non-sales staff onto proposal-suite seats drastically inflates total software spend.",
+        "The second category is self-hosted open-source e-signature software: Documenso Self-Hosted ($0 license), DocuSeal Self-Hosted ($0 license), and OpenSign AGPL self-hosted (free software license). Zero license fee does not mean zero total cost of ownership. Organizations must budget cloud compute, encrypted document storage, backup retention, TLS certificate management, SMTP email delivery, security patching, upgrade testing, and on-call engineering time. For a small business without dedicated DevOps staff, paying $480/yr for Documenso Teams or $1,188/yr for BoldSign Premium frequently costs less than a single day per quarter of senior engineering labor.",
+        "OpenSign specifically publishes an AGPL self-hosted license. Any software company modifying and serving AGPL code over a network, or embedding it within a commercial product, should obtain qualified legal review before deployment. If commercial licensing exceptions or vendor-managed hosting are required, treat those rates as quote-required and confirm directly with the vendor."
+      ],
+      "bullets": [
+        "Separate proposal-authoring seats (sales reps using Proposify or Qwilr) from general signing seats (HR, ops, finance using low-cost flat or capped tools) to avoid paying $35–$75/user/mo company-wide.",
+        "Quantify self-hosted overhead before approving a $0 license: infrastructure, SMTP relay, storage redundancy, audit-log backup, patching cadence, and incident response hours.",
+        "Review open-source license obligations—especially AGPL on OpenSign—before distributing modified code or exposing customized portals to external customers.",
+        "Confirm whether vendor-hosted upgrades, SSO, or enterprise support for self-hosted builds carry separate quote-required fees."
+      ]
+    },
+    {
+      "heading": "Unquoted Add-Ons, Procurement Controls, and Compliance Boundaries",
+      "paragraphs": [
+        "Sticker prices capture only base SaaS subscription or transaction charges. Real-world renewal packets routinely add line items that are either optional upgrades or omitted from public pricing pages: envelope overage bundles, SMS one-time passcode verification, identity verification checks, remote online notarization, custom CRM or ERP connectors, dedicated single sign-on (SSO), advanced audit exports, HIPAA/BAA addenda, and regional sales taxes or VAT. None of these add-ons can be reliably guessed from a generic pricing table; buyers should capture every applicable surcharge in writing inside the vendor quote before board or CFO approval.",
+        "Finally, pricing comparison must stay strictly separated from legal compliance assurance. Choosing a higher-priced tier does not automatically guarantee your signed agreements satisfy jurisdiction-specific rules under the US ESIGN Act, UETA, EU eIDAS, or regulated-industry recordkeeping statutes. Legal counsel should verify signature validity, signer identity assurance levels, consent disclosures, and retention schedules for each document class separately from the software procurement worksheet.",
+        "Disclaimer reminder: All USD amounts in this guide reflect verified public list pricing captured on 2026-12-20 strictly for internal software budgeting. Taxes, SMS authentication fees, notarization, custom add-ons, overage rates, and negotiated volume discounts are excluded unless explicitly stated; final written vendor quotes govern. This guide is not legal advice and does not certify ESIGN, UETA, or eIDAS compliance."
+      ],
+      "bullets": [
+        "Require written disclosure of overage unit prices, billing triggers, renewal uplift caps, and notice windows for seat reductions before signing annual contracts.",
+        "Keep tax, SMS delivery, notarization, and regulated identity-check fees as separate line items inside your internal procurement model.",
+        "Request a current vendor security packet and Data Processing Addendum alongside the price quote rather than assuming higher tiers satisfy compliance requirements.",
+        "Use a standardized Request for Quote (RFQ) sheet asking every shortlisted vendor the exact same seat count, annual volume, peak month volume, and signer-per-document assumptions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Pricing Archetype Matrix Across Verified 2026 Vendors",
+      "headers": [
+        "Pricing Archetype",
+        "Primary Billing Unit",
+        "Representative Verified Vendors",
+        "Verified Public Sticker Rate",
+        "Key Budget Trap or Quote-Required Gap"
+      ],
+      "rows": [
+        [
+          "Capped Per-User Subscription",
+          "User seat + envelope/doc cap",
+          "Docusign, Blueink, Zoho Sign Standard, BoldSign Growth, Signeasy Personal, Signaturely Personal",
+          "$5–$45/user/mo ($60–$540/user/yr)",
+          "Overage rates and seat-pooling rules not publicly quoted; mark quote-required."
+        ],
+        [
+          "Unlimited Per-User Subscription",
+          "User seat (unlimited docs/env)",
+          "Dropbox Sign Standard, BoldSign Business, Signeasy Business, Signaturely Business",
+          "$14–$40/user/mo annual ($50/mo monthly on Signaturely)",
+          "Dropbox Sign Standard enforces 2-seat ($600/yr) floor; verify fair-use clauses."
+        ],
+        [
+          "Team Bundle & Flat Unlimited",
+          "Base senders + add-on OR flat org",
+          "SignWell Business, Documenso Teams, BoldSign Premium, Documenso Platform",
+          "$30–$40/mo base; $99–$250/mo flat unlimited",
+          "Confirm Documenso Teams usage caps and enterprise add-ons via written quote."
+        ],
+        [
+          "Prepaid Credits & Event Usage",
+          "Per document or per invite",
+          "eSignatures.com, DocuSeal API, signNow Site License",
+          "$0.20–$0.49/doc credits; $0.20/doc API; $1.50/invite",
+          "Confirm exact invite/signer billing trigger; upfront credit cash outlay up to $100k."
+        ],
+        [
+          "High-Volume Waiver Tiers",
+          "Monthly document bundle",
+          "Smartwaiver (Basic, Starter, Business, Premium)",
+          "$22–$205/mo (100–2,500 waivers/mo)",
+          "Unused monthly quotas and overage pricing require written confirmation; waiver workflow fit."
+        ],
+        [
+          "Proposal Suites & Self-Hosted OSS",
+          "Proposal seat OR $0 OSS license",
+          "Proposify Build, Qwilr, Documenso, DocuSeal, OpenSign (AGPL)",
+          "$35–$75/user/mo annual OR $0 software license",
+          "Avoid buying proposal seats for non-sales staff; self-hosted omits cloud/ops/AGPL review."
+        ]
+      ]
+    },
+    {
+      "title": "Annualized Sticker Cost Comparison by Team Size (USD/Year)",
+      "headers": [
+        "Vendor & Plan",
+        "1 User/yr",
+        "5 Users/yr",
+        "10 Users/yr",
+        "20 Users/yr",
+        "Verified Floor, Cap, or Billing Rule"
+      ],
+      "rows": [
+        [
+          "Docusign Standard",
+          "$360",
+          "$1,800",
+          "$3,600",
+          "$7,200",
+          "100 env/user/yr; overage/pooling quote-required"
+        ],
+        [
+          "Docusign Business Pro",
+          "$540",
+          "$2,700",
+          "$5,400",
+          "$10,800",
+          "100 env/user/yr; overage/pooling quote-required"
+        ],
+        [
+          "Dropbox Sign Standard",
+          "$600",
+          "$1,500",
+          "$3,000",
+          "$6,000",
+          "2-seat min ($600/yr floor); unlimited requests"
+        ],
+        [
+          "SignWell Business",
+          "$360",
+          "$648",
+          "$1,368",
+          "$2,808",
+          "$30/mo incl. 3 senders + $12/extra; unlimited docs"
+        ],
+        [
+          "BoldSign Business",
+          "$180",
+          "$900",
+          "$1,800",
+          "$3,600",
+          "$15/user/mo; unlimited envelopes"
+        ],
+        [
+          "BoldSign Premium",
+          "$1,188",
+          "$1,188",
+          "$1,188",
+          "$1,188",
+          "$99/mo flat unlimited users; saves vs Business at 7+"
+        ],
+        [
+          "signNow Business",
+          "$96",
+          "$480",
+          "$960",
+          "$1,920",
+          "$8/user/mo; verify envelope cap on written quote"
+        ],
+        [
+          "signNow Business Premium",
+          "$180",
+          "$900",
+          "$1,800",
+          "$3,600",
+          "$15/user/mo; verify envelope cap on written quote"
+        ],
+        [
+          "Signeasy Business",
+          "$168",
+          "$840",
+          "$1,680",
+          "$3,360",
+          "$14/user/mo; unlimited envelopes"
+        ],
+        [
+          "Documenso Teams",
+          "$480",
+          "$480",
+          "$960",
+          "$1,920",
+          "$40/mo incl. 5 users + $8/extra; confirm limits"
+        ],
+        [
+          "Documenso Platform",
+          "$3,000",
+          "$3,000",
+          "$3,000",
+          "$3,000",
+          "$250/mo flat; unlimited plan tier"
+        ],
+        [
+          "Signaturely Business (annual)",
+          "$480",
+          "$2,400",
+          "$4,800",
+          "$9,600",
+          "$40/user/mo annual ($50 monthly); unlimited"
+        ],
+        [
+          "Proposify Build (annual)",
+          "$468",
+          "$2,340",
+          "$4,680",
+          "$9,360",
+          "$39/user/mo annual ($49 monthly); proposal suite"
+        ],
+        [
+          "Qwilr Business (annual)",
+          "$660",
+          "$3,300",
+          "$6,600",
+          "$13,200",
+          "$55/user/mo annual; proposal suite"
+        ]
+      ]
+    },
+    {
+      "title": "Usage, Waiver-Tier, and Self-Hosted Verified Public Rate Schedule",
+      "headers": [
+        "Vendor & Tier",
+        "Pricing Basis",
+        "Verified Public Rate",
+        "Included Allowance or Deposit",
+        "Unquoted or External Budget Items"
+      ],
+      "rows": [
+        [
+          "eSignatures.com (Starter)",
+          "Prepaid credits (no expiry)",
+          "$0.49/doc",
+          "$50–$100 deposit (~102–204 docs)",
+          "SMS, tax, and custom features quote-required"
+        ],
+        [
+          "eSignatures.com (Mid)",
+          "Prepaid credits (no expiry)",
+          "$0.45/doc",
+          "$1,000 deposit (~2,222 docs)",
+          "Larger deposits unlock $0.43 down to $0.20/doc"
+        ],
+        [
+          "eSignatures.com (Scale)",
+          "Prepaid credits (no expiry)",
+          "$0.33/doc",
+          "$10,000 deposit (~30,303 docs)",
+          "Upfront cash commitment; tax/add-ons excluded"
+        ],
+        [
+          "eSignatures.com (Max Tier)",
+          "Prepaid credits (no expiry)",
+          "$0.20/doc",
+          "$100,000 deposit (500,000 docs)",
+          "Working capital tied up upfront; verify refund policy"
+        ],
+        [
+          "DocuSeal API",
+          "Pay-per-document API",
+          "$0.20/doc",
+          "No published seat minimum listed",
+          "App development, hosting, and monitoring extra"
+        ],
+        [
+          "signNow Site License",
+          "Per-invite usage",
+          "$1.50/invite",
+          "No flat envelope bundle listed",
+          "Multi-signer invite definition quote-required"
+        ],
+        [
+          "Smartwaiver Basic",
+          "Monthly waiver bundle",
+          "$22/mo ($264/yr)",
+          "100 waivers/mo ($0.22 at full cap)",
+          "Overage fees and rollover rules quote-required"
+        ],
+        [
+          "Smartwaiver Starter",
+          "Monthly waiver bundle",
+          "$60/mo ($720/yr)",
+          "300 waivers/mo ($0.20 at full cap)",
+          "Overage fees and rollover rules quote-required"
+        ],
+        [
+          "Smartwaiver Business",
+          "Monthly waiver bundle",
+          "$160/mo ($1,920/yr)",
+          "1,000 waivers/mo ($0.16 at full cap)",
+          "Overage fees and rollover rules quote-required"
+        ],
+        [
+          "Smartwaiver Premium",
+          "Monthly waiver bundle",
+          "$205/mo ($2,460/yr)",
+          "2,500 waivers/mo ($0.082 at full cap)",
+          "Overage fees and rollover rules quote-required"
+        ],
+        [
+          "Documenso Self-Hosted",
+          "Self-hosted license",
+          "$0 software license",
+          "Self-managed deployment",
+          "Cloud compute, DB, SMTP, backups, engineering labor"
+        ],
+        [
+          "DocuSeal Self-Hosted",
+          "Self-hosted license",
+          "$0 software license",
+          "Self-managed deployment",
+          "Cloud compute, storage, security patching, ops labor"
+        ],
+        [
+          "OpenSign Self-Hosted",
+          "AGPL self-hosted license",
+          "$0 software license",
+          "AGPL open-source release",
+          "AGPL legal review, infra, ops; commercial tier quote-required"
+        ]
+      ]
+    },
+    {
+      "title": "Hidden Cost and Renewal Audit Checklist for Procurement",
+      "headers": [
+        "Cost or Contract Category",
+        "In Public Sticker Price?",
+        "Exact Question to Ask Vendor Sales",
+        "Budget Classification"
+      ],
+      "rows": [
+        [
+          "Extra envelope / overage fees",
+          "Rarely disclosed publicly",
+          "What exact unit rate applies above plan caps, and are seats pooled?",
+          "Quote-required variable cost"
+        ],
+        [
+          "SMS auth & identity checks",
+          "Typically excluded",
+          "How are SMS passcodes and ID verifications billed per recipient?",
+          "Variable per-signer add-on"
+        ],
+        [
+          "Remote online notarization",
+          "Excluded",
+          "Is notarization metered per session or bundled into an add-on pack?",
+          "Quote-required add-on"
+        ],
+        [
+          "Taxes, VAT, and withholding",
+          "Excluded",
+          "Which entity invoices the contract and how are indirect taxes applied?",
+          "Statutory external cost"
+        ],
+        [
+          "SSO, BAA, and audit exports",
+          "Often gated to higher tiers",
+          "Which compliance/security features require Enterprise upgrades?",
+          "Tier upgrade or quote-required"
+        ],
+        [
+          "Renewal price uplift caps",
+          "Not on public pricing pages",
+          "What percentage cap limits year-2 and year-3 renewal increases?",
+          "Order-form commercial term"
+        ],
+        [
+          "Self-hosted ops & AGPL review",
+          "Excluded ($0 license only)",
+          "What internal infra, patching, and legal review hours recur yearly?",
+          "Internal IT & legal budget"
+        ]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Worked Case Study: 12-Person B2B Services Firm Sending 950 Documents/Year",
+    "summary": "A 12-person B2B services firm (sales ops, finance, HR, legal ops) needs all 12 employees able to send agreements directly, averaging 950 completed agreements per year (about 79/mo) with no dedicated DevOps team. Below is the verified 2026 annual software sticker cost across nine shortlisted options before taxes, SMS, notarization, or custom add-ons. Note that BoldSign Premium saves $972/yr vs BoldSign Business and $3,132/yr vs Docusign Standard; eSignatures.com has the lowest SaaS cash outlay ($500 deposit, $446.50 consumed) if its template/API workflow fits; DocuSeal API is $190/yr strictly in API fees but requires engineering build and hosting.",
+    "rows": [
+      [
+        "Docusign Standard (12 × $30 × 12)",
+        "$4,320/yr",
+        "100 env/user/yr (1,200 total if pooled; confirm pooling & overages via quote)"
+      ],
+      [
+        "Docusign Business Pro (12 × $45 × 12)",
+        "$6,480/yr",
+        "100 env/user/yr (confirm advanced features, pooling & overages via quote)"
+      ],
+      [
+        "Dropbox Sign Standard (12 × $25 × 12)",
+        "$3,600/yr",
+        "2-seat floor met; unlimited signature requests; taxes/add-ons excluded"
+      ],
+      [
+        "BoldSign Business (12 × $15 × 12)",
+        "$2,160/yr",
+        "Unlimited envelopes; costs $972/yr more than flat-rate BoldSign Premium"
+      ],
+      [
+        "BoldSign Premium (flat $99 × 12)",
+        "$1,188/yr",
+        "Unlimited users; best flat-rate SaaS benchmark ($1.25/doc effective at 950)"
+      ],
+      [
+        "SignWell Business ($30 + 9 × $12 = $138/mo × 12)",
+        "$1,656/yr",
+        "Unlimited documents; centralizing to 3 senders drops cost to $360/yr"
+      ],
+      [
+        "Documenso Teams ($40 + 7 × $8 = $96/mo × 12)",
+        "$1,152/yr",
+        "5 users included + 7 extra; confirm document allowances/terms on quote"
+      ],
+      [
+        "signNow Business (12 × $8 × 12)",
+        "$1,152/yr",
+        "Lowest per-seat list rate; confirm envelope allowance/overages on quote"
+      ],
+      [
+        "Signeasy Business (12 × $14 × 12)",
+        "$2,016/yr",
+        "Unlimited envelopes; $144/yr below BoldSign Business"
+      ],
+      [
+        "DocuSeal Cloud Pro (12 × $200/yr annual)",
+        "$2,400/yr",
+        "Monthly rate ($20/user/mo) would be $2,880/yr; annual saves $480/yr"
+      ],
+      [
+        "eSignatures.com ($500 deposit @ $0.47/doc)",
+        "$446.50 consumed ($500 cash)",
+        "Unlimited users, non-expiring; leaves $53.50 unused (~113 docs remaining)"
+      ],
+      [
+        "DocuSeal API (950 × $0.20/doc)",
+        "$190/yr API fee only",
+        "Excludes developer integration, hosting, backups, and ongoing maintenance"
+      ],
+      [
+        "DocuSeal / Documenso / OpenSign Self-Hosted",
+        "$0 software license",
+        "Excludes cloud infra, patching, backups, DevOps hours, and AGPL review"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which e-signature pricing model is cheapest for a small team of 1 to 3 senders?",
+      "a": "For very light volume (under 5 documents/month), free tiers from SignWell (3 docs/mo), Zoho Sign (5 env/mo), or BoldSign (25 env/mo) often cover basic testing or solo work. Paid solo plans include Signeasy Personal ($7/mo, 5 env/mo), Docusign Personal ($11/mo, 5 env/mo), and Zoho Sign Standard ($10/user/mo, 25 env/user/mo). For 2 to 3 active senders needing unlimited documents, SignWell Business ($30/mo = $360/yr for 3 senders) or BoldSign Business ($15/user/mo = $540/yr for 3 seats) avoid seat-floor surprises like Dropbox Sign Standard's 2-seat minimum ($600/yr)."
+    },
+    {
+      "q": "When exactly does BoldSign Premium ($99/mo) beat per-seat plans?",
+      "a": "Against BoldSign Business ($15/user/mo), the exact crossover is 7 users: 6 seats cost $90/mo ($1,080/yr), while 7 seats cost $105/mo ($1,260/yr) compared with $99/mo ($1,188/yr) flat on Premium—saving $72/yr right away and making every extra user free. Against Docusign Standard ($30/user/mo), even 4 users ($120/mo = $1,440/yr) exceed BoldSign Premium's flat annual fee by $252/yr, assuming feature requirements match."
+    },
+    {
+      "q": "Why do annual and monthly prices differ so sharply on some vendors?",
+      "a": "Vendors discount annual prepayments to reduce churn and collection overhead. For example, Signaturely Business costs $40/user/mo annually ($480/yr) versus $50/user/mo monthly ($600/yr)—a 25% premium for month-to-month flexibility. Proposify Build is $39/user/mo annual ($468/yr) versus $49 monthly ($588/yr), and DocuSeal Cloud Pro charges $200/yr annually versus $240/yr at $20/mo. Teams with steady year-round volume usually save meaningfully on annual billing, whereas short pilot projects benefit from monthly flexibility."
+    },
+    {
+      "q": "Are self-hosted tools like Documenso, DocuSeal, or OpenSign really free?",
+      "a": "Only the base software license is $0. Hosting servers, databases, encrypted PDF storage, SMTP email delivery, TLS certificates, backups, security patching, and engineering support remain internal expenses. In addition, OpenSign uses an AGPL license, so commercial products or modified network deployments should undergo legal review before rollout. Compare total operational hours against low-cost managed tiers such as Documenso Teams ($480/yr) or BoldSign Premium ($1,188/yr) before committing engineering resources."
+    },
+    {
+      "q": "Should non-sales departments share seats on Proposify or Qwilr?",
+      "a": "Usually no. Proposify Build ($39/user/mo annual) and Qwilr ($35–$75/user/mo annual) price for interactive sales proposal authoring, formatting, and deal tracking in addition to signing. Assigning HR, procurement, or legal staff to those tiers adds substantial unnecessary license cost compared with standalone unlimited e-signature plans ($14–$25/user/mo) or flat unlimited-user tiers ($99/mo on BoldSign Premium)."
+    },
+    {
+      "q": "What should I do when a vendor's public pricing page omits envelope overage or API rates?",
+      "a": "Treat every omitted fee—extra envelope overages, envelope pooling across users, API tiers, SMS passcodes, notarization, SSO, and volume discounts—as quote-required. Never insert assumed estimates into a signed procurement approval packet. Request written pricing for those exact line items inside a formal vendor quote and attach that quote to your final budget comparison."
+    },
+    {
+      "q": "Do these USD pricing tables account for taxes or guarantee ESIGN/UETA/eIDAS compliance?",
+      "a": "No. Every USD number is strictly an internal software budgeting estimate drawn from public vendor pages verified on 2026-12-20, excluding sales tax, VAT, SMS fees, notarization, and custom add-ons. Written vendor quotes govern contract pricing, and selecting any vendor or tier does not represent legal advice or certification of ESIGN, UETA, or eIDAS compliance. Consult qualified legal counsel for signature validity and retention requirements."
+    }
+  ],
+  "sources": [
+    { "label": "Docusign Products and Pricing", "url": "https://www.docusign.com/products-and-pricing" },
+    { "label": "Dropbox Sign Pricing", "url": "https://sign.dropbox.com/products/dropbox-sign/pricing" },
+    { "label": "SignWell Pricing", "url": "https://www.signwell.com/pricing/" },
+    { "label": "BoldSign Pricing", "url": "https://boldsign.com/pricing/" },
+    { "label": "signNow Pricing", "url": "https://www.signnow.com/pricing" },
+    { "label": "Zoho Sign Pricing", "url": "https://www.zoho.com/sign/pricing.html" },
+    { "label": "Signeasy Pricing", "url": "https://signeasy.com/pricing/" },
+    { "label": "Signaturely Pricing", "url": "https://signaturely.com/pricing/" },
+    { "label": "Xodo Sign Pricing", "url": "https://xodosign.com/pricing" },
+    { "label": "Blueink Pricing", "url": "https://blueink.com/pricing/" },
+    { "label": "eSignatures.com Pricing", "url": "https://esignatures.com/pricing" },
+    { "label": "Documenso Pricing", "url": "https://documenso.com/pricing" },
+    { "label": "DocuSeal Pricing", "url": "https://www.docuseal.com/pricing" },
+    { "label": "OpenSign Pricing", "url": "https://www.opensignlabs.com/pricing" },
+    { "label": "Smartwaiver Pricing", "url": "https://www.smartwaiver.com/pricing/" },
+    { "label": "Proposify Pricing", "url": "https://www.proposify.com/pricing" },
+    { "label": "Qwilr Pricing", "url": "https://qwilr.com/pricing/" }
+  ]
+}
