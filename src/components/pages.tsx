@@ -114,14 +114,28 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
   const t = labels(locale);
   const { account, startCheckout, startGoogleSignIn } = useSignAccount();
   const [msg, setMsg] = useState("");
+  const [busyPlan, setBusyPlan] = useState<"pro" | "featured" | null>(null);
+  const zh = locale === "zh" || locale === "zh-tw";
+
+  // 与线上目录价格精确一致：Pro $12 享 75 折 -> $9；Featured $29 享 7 折 -> $20.30
+  const proRegular = 12;
+  const proSale = "9";
+  const featuredRegular = 29;
+  const featuredSale = "20.30";
+  const allAccessUrl = "https://windseed.app/pricing?from=sign-petrel-dir";
 
   useEffect(() => { trackEvent("pricing_view", "pricing"); }, []);
 
-  async function buyPro() {
+  // 免前置登录直接发起收银台结账
+  async function handleBuy(plan: "pro" | "featured") {
     setMsg("");
-    trackEvent("checkout_started", "pro");
-    const res = await startCheckout("pro");
-    if (!res.ok) setMsg(res.error ?? "Checkout unavailable.");
+    setBusyPlan(plan);
+    trackEvent("checkout_started", plan);
+    const res = await startCheckout(plan);
+    if (!res.ok) {
+      setMsg(res.error ?? "Checkout unavailable.");
+      setBusyPlan(null);
+    }
   }
 
   return (
@@ -130,57 +144,148 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
       <h1>{t.pricingTitle}</h1>
       <p className="sp-lead">{t.pricingSub}</p>
 
+      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
+      {!account.loggedIn && (
+        <section className="sp-signin-strip">
+          <span>
+            {zh
+              ? "已购买 Pro 工作簿？用 Google 登录即可恢复下载权限；新买家可直接免登录结账。"
+              : "Already own Pro? Sign in with Google to restore access. New buyers can check out directly below."}
+          </span>
+          <button type="button" className="sp-btn-outline" style={{ whiteSpace: "nowrap" }} onClick={() => startGoogleSignIn()}>
+            {t.googleSignIn}
+          </button>
+        </section>
+      )}
+
       <div className="sp-pricing-grid">
         <section className="sp-tier">
-          <span className="sp-tier-tag">{t.tierFreeTag}</span>
-          <div className="sp-tier-price sp-mono">$0</div>
-          <span className="sp-muted">{t.tierFreeSub}</span>
+          <div className="sp-tier-head">
+            <span className="sp-tier-tag">{t.tierFreeTag}</span>
+          </div>
+          <div className="sp-price-row">
+            <div className="sp-tier-price sp-mono">$0</div>
+          </div>
+          <p className="sp-tier-sub">{t.tierFreeSub}</p>
           <ul>
             <li>{t.tierFreeF1}</li>
             <li>{t.tierFreeF2}</li>
             <li>{t.tierFreeF3}</li>
           </ul>
-          <a className="sp-btn-outline" href="/api/export/sample" onClick={() => trackEvent("sample_download", "pricing")}>
-            {t.tierFreeBtn}
-          </a>
+          <div className="sp-tier-foot">
+            <a className="sp-btn-outline" href="/api/export/sample" onClick={() => trackEvent("sample_download", "pricing")}>
+              {t.tierFreeBtn}
+            </a>
+          </div>
         </section>
 
+        {/* Pro 完整工作簿：原价 $12 划线，自动套用 WELCOME25 实付 $9 */}
         <section className="sp-tier sp-tier-pro">
-          <span className="sp-tier-tag">{t.tierProTag}</span>
-          <div className="sp-tier-price sp-mono">$12</div>
-          <span className="sp-muted">{t.tierProSub}</span>
+          <div className="sp-tier-head">
+            <span className="sp-tier-tag">{zh ? "Pro 完整工作簿" : "Pro Workbook"}</span>
+            <span className="sp-promo-pill sp-mono">WELCOME25 · 25% OFF</span>
+          </div>
+          <div className="sp-price-row">
+            <div className="sp-tier-price sp-mono">${proSale}</div>
+            <span className="sp-tier-strike sp-mono">${proRegular}</span>
+          </div>
+          <p className="sp-tier-sub">
+            {zh
+              ? "一次买断 · 自动套用 WELCOME25 · 免登录直达收银台"
+              : "One-time · WELCOME25 auto-applied · No sign-in needed before checkout"}
+          </p>
           <ul>
             <li>{t.tierProF1}</li>
             <li>{t.tierProF2}</li>
             <li>{t.tierProF3}</li>
             <li>{t.tierProF4}</li>
           </ul>
-          {account.active ? (
-            <a className="sp-btn-primary" href="/api/export/workbook" onClick={() => trackEvent("export_download", "pricing")}>
-              {t.tierProDownloadBtn}
-            </a>
-          ) : (
-            <button type="button" className="sp-btn-primary" onClick={buyPro}>{t.tierProBtn}</button>
-          )}
+          <div className="sp-tier-foot">
+            {account.active ? (
+              <a className="sp-btn-primary" href="/api/export/workbook" onClick={() => trackEvent("export_download", "pricing")}>
+                {t.tierProDownloadBtn}
+              </a>
+            ) : (
+              <button type="button" className="sp-btn-primary" disabled={busyPlan === "pro"} onClick={() => handleBuy("pro")}>
+                {busyPlan === "pro"
+                  ? (zh ? "正在前往结账..." : "Opening checkout...")
+                  : (zh ? `买断 Pro 工作簿 ($${proSale})` : `Unlock Pro — $${proSale}`)}
+              </button>
+            )}
+            <p className="sp-tier-guarantee">
+              {zh
+                ? "14 天全额退款保障 · 免登录即付"
+                : "14-day refund guarantee · No sign-in needed before checkout"}
+            </p>
+          </div>
         </section>
 
+        {/* 厂商优先收录：原价 $29 划线，自动套用 FOUNDER30 实付 $20.30 */}
         <section className="sp-tier">
-          <span className="sp-tier-tag">{t.tierVendorTag}</span>
-          <div className="sp-tier-price sp-mono">$29</div>
-          <span className="sp-muted">{t.tierVendorSub}</span>
+          <div className="sp-tier-head">
+            <span className="sp-tier-tag">{zh ? "厂商优先精选" : "Featured Listing"}</span>
+            <span className="sp-promo-pill sp-mono">FOUNDER30 · 30% OFF</span>
+          </div>
+          <div className="sp-price-row">
+            <div className="sp-tier-price sp-mono">${featuredSale}</div>
+            <span className="sp-tier-strike sp-mono">${featuredRegular}</span>
+          </div>
+          <p className="sp-tier-sub">
+            {zh
+              ? "一次买断 · 自动套用 FOUNDER30 · 免登录直接付款"
+              : "One-time · FOUNDER30 auto-applied · No sign-in needed before checkout"}
+          </p>
           <ul>
             <li>{t.tierVendorF1}</li>
             <li>{t.tierVendorF2}</li>
             <li>{t.tierVendorF3}</li>
           </ul>
-          <Link to="/$" params={{ _splat: "submit" }} className="sp-btn-outline">{t.tierVendorBtn}</Link>
+          <div className="sp-tier-foot">
+            {account.featuredActive ? (
+              <Link to="/$" params={{ _splat: "submit" }} className="sp-btn-outline">
+                {zh ? "已购优先精选 · 提交产品" : "Featured Active · Submit Tool"}
+              </Link>
+            ) : (
+              <button type="button" className="sp-btn-outline" disabled={busyPlan === "featured"} onClick={() => handleBuy("featured")}>
+                {busyPlan === "featured"
+                  ? (zh ? "正在前往结账..." : "Opening checkout...")
+                  : (zh ? `开通优先精选 ($${featuredSale})` : `Get Featured — $${featuredSale}`)}
+              </button>
+            )}
+            <p className="sp-tier-guarantee">
+              {zh
+                ? "14 天退款保障 · 48 小时人工加急审核"
+                : "14-day refund guarantee · 48-hour priority B2B review"}
+            </p>
+          </div>
         </section>
       </div>
 
       {msg && <p className="sp-overage sp-mt">{msg}</p>}
-      {!account.loggedIn && (
-        <p className="sp-mt"><button type="button" className="sp-inline-btn" onClick={() => startGoogleSignIn()}>{t.googleSignIn}</button></p>
-      )}
+
+      {/* 无边框纯底色 WindSeed 全站会员横幅 */}
+      <section className="sp-allaccess">
+        <div className="sp-allaccess-copy">
+          <div className="sp-tier-head" style={{ justifyContent: "flex-start" }}>
+            <span className="sp-tier-tag">{zh ? "WindSeed 全站通用会员" : "WindSeed All-Access Membership"}</span>
+            <span className="sp-promo-pill sp-mono">{zh ? "省 57% · WELCOME25" : "Save 57% · WELCOME25"}</span>
+          </div>
+          <h2>
+            {zh
+              ? "WindSeed All-Access Membership — $6.19/mo（年付结账套用 WELCOME25）"
+              : "WindSeed All-Access Membership — $6.19/mo billed yearly with WELCOME25"}
+          </h2>
+          <p>
+            {zh
+              ? "原价 $99/yr · 省 57% · 一次解锁 128 款总价值 $2,548 的 Pro 产品，包含 SignPetrel Pro 及全线比价目录与商务工具。"
+              : "$99/yr regular · Save 57% · unlocks 128 Pro products worth $2,548, including SignPetrel Pro and every WindSeed procurement directory."}
+          </p>
+        </div>
+        <a href={allAccessUrl} target="_blank" rel="noopener noreferrer" className="sp-btn-primary" style={{ whiteSpace: "nowrap" }}>
+          {zh ? "查看全站会员 ($6.19/mo)" : "Get All-Access — $6.19/mo"}
+        </a>
+      </section>
+
       <p className="sp-disclaimer">{t.detailDisclaimer}</p>
     </main>
   );
@@ -329,7 +434,7 @@ export function PolicyPage({ locale, kind }: { locale: SiteLocale; kind: "privac
       ? "SignPetrel stores minimal anonymous page metrics on production only and relies on WindSeed Google sign-in for purchased workbooks and vendor submissions. We do not sell email addresses or contract data."
       : kind === "terms"
       ? "All pricing entries and annual cost estimates are for internal software budgeting only. SignPetrel does not provide legal advice or ESIGN/UETA/eIDAS compliance certification. Written vendor quotes always govern."
-      : "One-time purchases of the Excel workbook ($12) or vendor priority review ($29) can be refunded within 14 days if the file is defective or review has not started. Contact support through your account email.";
+      : "One-time purchases of the Excel workbook ($12 regular, $9 with WELCOME25) or vendor priority review ($29 regular, $20.30 with FOUNDER30) are covered by a 14-day refund guarantee if the file is defective or review has not started. Contact support through your account email.";
   return (
     <main className="sp-wrap" style={{ maxWidth: 760 }}>
       <Link to="/" className="sp-back">← {t.back}</Link>
